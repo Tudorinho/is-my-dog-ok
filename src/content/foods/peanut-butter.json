@@ -7,9 +7,15 @@
     "options": [
       {
         "id": "plain",
-        "label": "and it has no xylitol",
+        "label": "a little, without xylitol",
         "verdict": "watch",
-        "why": "Plain peanut butter is a common treat in small amounts. A lot of it is fatty and can upset his stomach."
+        "why": "Plain peanut butter is a common treat in small amounts."
+      },
+      {
+        "id": "lots",
+        "label": "a lot, without xylitol",
+        "verdict": "today",
+        "why": "Peanut butter is fatty, and a lot of it can upset his stomach or his pancreas."
       },
       {
         "id": "xylitol",
@@ -39,6 +45,12 @@
       "title": "Merck Veterinary Manual, Xylitol Toxicosis in Dogs",
       "url": "https://www.merckvetmanual.com/toxicology/food-hazards/xylitol-toxicosis-in-dogs",
       "quote": "have been associated with hypoglycemia in dogs",
+      "checked": "2026-12-23"
+    },
+    {
+      "title": "ASPCA, People Foods to Avoid Feeding Your Pets",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/people-foods-avoid-feeding-your-pets",
+      "quote": "These fats can cause vomiting and diarrhea, and potentially pancreatitis in some pets.",
       "checked": "2026-12-23"
     }
   ]

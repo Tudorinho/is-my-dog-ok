@@ -3,10 +3,29 @@
   "aliases": ["bread", "toast", "bun", "baguette", "bagel"],
   "group": "food",
   "rule": {
-    "kind": "fixed",
-    "verdict": "watch"
+    "kind": "choice",
+    "options": [
+      {
+        "id": "small",
+        "label": "a small piece",
+        "verdict": "watch",
+        "why": "Small pieces of plain baked bread are a common treat."
+      },
+      {
+        "id": "lots",
+        "label": "and a lot of it",
+        "verdict": "today",
+        "why": "A lot of bread can upset his stomach. If it held raisins, garlic or onion, or was raw dough, search for those instead."
+      },
+      {
+        "id": "unknown",
+        "label": "but I don’t know how much",
+        "verdict": "today",
+        "why": "A lot of bread can upset his stomach, so we have to assume the worse case."
+      }
+    ]
   },
-  "why": "Small pieces of plain baked bread are a common treat. Raisins, garlic or raw dough in it change the answer, so search for those.",
+  "why": "Small pieces of plain baked bread are a common treat. Raisins, garlic, onion and raw dough are dangerous, so search for those instead.",
   "signs": "Vomiting, diarrhoea, gagging or a swollen belly.",
   "onset": null,
   "sources": [

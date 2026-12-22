@@ -6,12 +6,14 @@ import { GROUPS } from "../lib/groups";
 interface Props {
   foods: FoodEntry[];
   label: string;
+  /** What follows in the sentence. Kept inside, so that it never starts a line on its own. */
+  end: string;
   onPick: (food: FoodEntry) => void;
   onOther: (typed: string) => void;
 }
 
 /** The blank for what he ate: a button in the sentence that opens a searchable list. */
-export function FoodPicker({ foods, label, onPick, onOther }: Props) {
+export function FoodPicker({ foods, label, end, onPick, onOther }: Props) {
   const dialog = useRef<HTMLDialogElement>(null);
   const list = useRef<HTMLDivElement>(null);
   const id = useId();
@@ -73,6 +75,9 @@ export function FoodPicker({ foods, label, onPick, onOther }: Props) {
       <button type="button" className="slot text-left" aria-haspopup="dialog" onClick={open}>
         <span className="sr-only">What he ate: </span>
         {label}
+        <span aria-hidden="true" className="text-cream">
+          {end}
+        </span>
       </button>
       <dialog
         ref={dialog}

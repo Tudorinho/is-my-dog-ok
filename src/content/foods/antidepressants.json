@@ -8,7 +8,10 @@
     "Cymbalta",
     "Effexor",
     "sleeping pills",
-    "anxiety medicine"
+    "anxiety medicine",
+    "Xanax",
+    "Valium",
+    "Lexapro"
   ],
   "group": "poison",
   "rule": {

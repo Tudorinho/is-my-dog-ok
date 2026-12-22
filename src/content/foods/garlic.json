@@ -1,6 +1,6 @@
 {
   "label": "garlic",
-  "aliases": ["garlic bread", "garlic powder", "garlic butter"],
+  "aliases": ["garlic bread", "garlic powder", "garlic butter", "hummus", "pesto", "pasta sauce"],
   "group": "food",
   "rule": {
     "kind": "fixed",

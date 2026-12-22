@@ -11,7 +11,14 @@
     "leeks",
     "chives",
     "gravy",
-    "stuffing"
+    "stuffing",
+    "guacamole",
+    "ketchup",
+    "onion soup",
+    "curry",
+    "salsa",
+    "barbecue sauce",
+    "stew"
   ],
   "group": "food",
   "rule": {

@@ -12,7 +12,7 @@ A website for the moment your dog has eaten something he shouldn't. Complete one
 
 There are three answers: **call now**, **call your vet today** and **watch him**. None of them says that something is safe, because the sources do not either.
 
-Each of the 78 entries follows one of three rules:
+Each of the 80 entries follows one of three rules:
 
 | Rule                                                | Example                                                               |
 | --------------------------------------------------- | --------------------------------------------------------------------- |

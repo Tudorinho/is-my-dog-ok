@@ -14,14 +14,14 @@
       {
         "id": "lots",
         "label": "and a lot of it",
-        "verdict": "today",
-        "why": "Cheese is fatty and salty, and a lot of it can make him ill."
+        "verdict": "now",
+        "why": "Cheese is fatty, and a lot of fat can inflame his pancreas."
       },
       {
         "id": "unknown",
         "label": "but I don’t know how much",
-        "verdict": "today",
-        "why": "A lot of cheese can make him ill, so we have to assume the worse case."
+        "verdict": "now",
+        "why": "A lot of fat can inflame his pancreas, so we have to assume the worse case."
       }
     ]
   },
@@ -39,6 +39,12 @@
       "title": "ASPCA, Sharing is Caring: Foods You Can Safely Share with Your Pet",
       "url": "https://www.aspca.org/news/sharing-caring-foods-you-can-safely-share-your-pet",
       "quote": "too much can lead to digestive upset",
+      "checked": "2026-12-23"
+    },
+    {
+      "title": "ASPCA, Be On the Lookout at Your Cookout",
+      "url": "https://www.aspca.org/news/be-lookout-your-cookout",
+      "quote": "Fatty foods such as hot dogs, burgers, nuts and cheese can also cause concerns, such as pancreatitis, when ingested.",
       "checked": "2026-12-23"
     }
   ]

@@ -9,7 +9,12 @@
     "espresso",
     "pre-workout",
     "green tea",
-    "cola"
+    "cola",
+    "latte",
+    "cappuccino",
+    "tea",
+    "matcha",
+    "guarana"
   ],
   "group": "food",
   "rule": {

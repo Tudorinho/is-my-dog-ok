@@ -11,7 +11,8 @@
     "mouldy bread",
     "mouldy nuts",
     "fallen apples",
-    "food waste"
+    "food waste",
+    "moldy food"
   ],
   "group": "food",
   "rule": {

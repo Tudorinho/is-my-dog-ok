@@ -1,6 +1,17 @@
 {
   "label": "ice cream",
-  "aliases": ["vanilla ice cream", "gelato", "ice lolly", "frozen yoghurt", "milk", "cream", "yoghurt", "custard"],
+  "aliases": [
+    "vanilla ice cream",
+    "gelato",
+    "ice lolly",
+    "frozen yoghurt",
+    "milk",
+    "cream",
+    "yoghurt",
+    "custard",
+    "yogurt",
+    "frozen yogurt"
+  ],
   "group": "food",
   "rule": {
     "kind": "choice",

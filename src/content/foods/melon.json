@@ -3,11 +3,30 @@
   "aliases": ["watermelon", "cantaloupe", "melon rind"],
   "group": "food",
   "rule": {
-    "kind": "fixed",
-    "verdict": "watch"
+    "kind": "choice",
+    "options": [
+      {
+        "id": "flesh",
+        "label": "without the rind",
+        "verdict": "watch",
+        "why": "Vets at Tufts University list melon among the fruits that dogs can have."
+      },
+      {
+        "id": "peel",
+        "label": "and the rind too",
+        "verdict": "today",
+        "why": "We found no good source on what happens when a dog eats the rind, so ask your vet."
+      },
+      {
+        "id": "unknown",
+        "label": "but I don’t know which part",
+        "verdict": "today",
+        "why": "We found no good source on that part, so we have to assume the worse case."
+      }
+    ]
   },
-  "why": "Vets at Tufts University list melon among the fruits that dogs can have. The rind is hard to digest.",
-  "signs": "Vomiting, diarrhoea, gagging or a swollen belly.",
+  "why": "The fruit is a small problem. Ask your vet about the rind.",
+  "signs": "Gagging, vomiting, belly pain, no appetite or no stools.",
   "onset": null,
   "sources": [
     {

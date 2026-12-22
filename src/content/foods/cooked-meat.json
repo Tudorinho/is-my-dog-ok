@@ -1,19 +1,50 @@
 {
-  "label": "plain cooked meat",
+  "label": "cooked meat",
   "aliases": ["chicken", "cooked chicken", "turkey", "beef", "pork", "steak"],
   "group": "food",
   "rule": {
-    "kind": "fixed",
-    "verdict": "watch"
+    "kind": "choice",
+    "options": [
+      {
+        "id": "small",
+        "label": "a little, without bones",
+        "verdict": "watch",
+        "why": "Small amounts of plain lean meat are fine for dogs, according to the ASPCA."
+      },
+      {
+        "id": "lots",
+        "label": "a lot, without bones",
+        "verdict": "today",
+        "why": "A lot of meat, above all fatty meat, can upset his stomach or his pancreas."
+      },
+      {
+        "id": "bones",
+        "label": "with bones, onion or garlic",
+        "verdict": "now",
+        "why": "Cooked bones can splinter, and onion and garlic damage his blood."
+      },
+      {
+        "id": "unknown",
+        "label": "but I don’t know what was in it",
+        "verdict": "now",
+        "why": "It may have held bones, onion or garlic, so we have to assume the worse case."
+      }
+    ]
   },
-  "why": "Small amounts of lean cooked meat are fine for dogs, according to the ASPCA. Bones, onion, garlic and gravy are not.",
-  "signs": "Vomiting, diarrhoea, gagging or a swollen belly.",
+  "why": "It depends on the bones, and on what it was cooked with.",
+  "signs": "Gagging, vomiting, belly pain, blood in his stools, no appetite or pale gums.",
   "onset": null,
   "sources": [
     {
       "title": "ASPCA, Sharing is Caring: Foods You Can Safely Share with Your Pet",
       "url": "https://www.aspca.org/news/sharing-caring-foods-you-can-safely-share-your-pet",
       "quote": "Small amounts of lean cooked chicken, turkey, beef or pork that are free of bones and seasoning are also okay.",
+      "checked": "2026-12-23"
+    },
+    {
+      "title": "PDSA, Avoid emergency vet visits this Easter",
+      "url": "https://www.pdsa.org.uk/press-office/real-life-stories/avoid-emergency-vet-visits-this-easter",
+      "quote": "Cooked bones pose the most danger, as they can splinter and pierce a dog’s organs.",
       "checked": "2026-12-23"
     }
   ]

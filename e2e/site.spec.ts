@@ -24,10 +24,10 @@ test("works out a dose, and follows every change", async ({ page }) => {
   await expect(verdict(page)).toHaveCount(0);
 
   await amount(page).fill("40");
-  await expect(page.getByText("Add what he weighs.")).toBeVisible();
+  await expect(page.getByText("Add what he weighs.").first()).toBeVisible();
   await weight(page).fill("12");
   await expect(verdict(page)).toHaveText("Call your vet today");
-  await expect(page.getByText("That is 19 mg")).toBeVisible();
+  await expect(page.getByText("That is 18.6 mg")).toBeVisible();
 
   // The same number in pounds is a much lighter dog.
   await page.getByLabel("Unit for his weight").selectOption("lb");
@@ -38,6 +38,8 @@ test("works out a dose, and follows every change", async ({ page }) => {
   await amount(page).fill("2,5");
   await expect(verdict(page)).toHaveText("Watch him");
 
+  await amount(page).fill("40g");
+  await expect(page.getByText("Type each number on its own").last()).toBeVisible();
   for (const nonsense of ["", "0", "abc", "-5"]) {
     await amount(page).fill(nonsense);
     await expect(verdict(page)).toHaveCount(0);
@@ -52,7 +54,7 @@ test("forgets the amount when the food changes", async ({ page }) => {
   await amount(page).fill("500");
   await weight(page).fill("5");
   await expect(verdict(page)).toHaveText("Call now");
-  await eat(page, "banana");
+  await eat(page, "carrot");
   await expect(verdict(page)).toHaveText("Watch him");
   await eat(page, "milk chocolate");
   await expect(amount(page)).toHaveValue("");
@@ -66,10 +68,10 @@ test("finds everyday words, and never leaves an unknown food without advice", as
   await expect(picker(page)).toContainText("ibuprofen");
   await expect(verdict(page)).toHaveText("Call now");
 
-  await eat(page, "moon rock");
-  await expect(picker(page)).toContainText("moon rock");
+  await eat(page, "granite");
+  await expect(picker(page)).toContainText("granite");
   await expect(verdict(page)).toHaveText("Call your vet and ask");
-  await expect(page.getByText("We don’t know “moon rock”")).toBeVisible();
+  await expect(page.getByText("We don’t know “granite”").first()).toBeVisible();
 });
 
 test("asks one more thing when it matters", async ({ page }) => {
@@ -99,6 +101,12 @@ test("draws the breed, puts it in the summary and changes nothing else", async (
     "“My mixed-breed dog ate grapes (about 10) just now. He weighs 9 kg.”",
   );
   await expect(verdict(page)).toHaveText("Call now");
+
+  // The unit chosen here is the one the next answer uses.
+  await page.getByLabel("Unit for his weight").selectOption("lb");
+  await expect(page.getByTestId("tell")).toContainText("He weighs 9 lb.");
+  await eat(page, "ibuprofen");
+  await expect(page.getByTestId("tell")).toHaveText("“My mixed-breed dog ate ibuprofen. He weighs 9 lb.”");
 });
 
 test("remembers the dog, and still works when storage is blocked", async ({ page, browser }) => {
@@ -149,7 +157,7 @@ test("answers without JavaScript", async ({ browser }) => {
   await expect(verdict(page)).toHaveText("Call now");
   await expect(page.locator("html")).toHaveAttribute("data-verdict", "now");
   await page.goto("dark-chocolate/");
-  await expect(page.getByRole("row", { name: "10 kg 17 g 35 g" })).toBeVisible();
+  await expect(page.getByRole("row", { name: "10 kg (22 lb) 17 g 35 g" })).toBeVisible();
   await page.goto("homework/");
   await expect(page.getByText("A lot of paper can block his gut, and so can a cover or staples.")).toBeVisible();
   await context.close();

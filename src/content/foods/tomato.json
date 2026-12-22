@@ -1,6 +1,6 @@
 {
   "label": "tomato",
-  "aliases": ["tomatoes", "cherry tomatoes", "green tomato", "tomato plant", "ketchup"],
+  "aliases": ["tomatoes", "cherry tomatoes", "green tomato", "tomato plant"],
   "group": "food",
   "rule": {
     "kind": "choice",

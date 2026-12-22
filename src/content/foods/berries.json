@@ -1,12 +1,12 @@
 {
   "label": "strawberries or blueberries",
-  "aliases": ["strawberry", "blueberry", "berries"],
+  "aliases": ["strawberry", "blueberry"],
   "group": "food",
   "rule": {
     "kind": "fixed",
     "verdict": "watch"
   },
-  "why": "The ASPCA lists both among the foods that dogs can have in small amounts.",
+  "why": "The ASPCA lists both among the foods that dogs can have in small amounts. Wild or unknown berries are different: call your vet about those.",
   "signs": "Vomiting, diarrhoea, gagging or a swollen belly.",
   "onset": null,
   "sources": [

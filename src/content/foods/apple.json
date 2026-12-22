@@ -3,11 +3,36 @@
   "aliases": ["apples", "apple core", "apple seeds"],
   "group": "food",
   "rule": {
-    "kind": "fixed",
-    "verdict": "watch"
+    "kind": "choice",
+    "options": [
+      {
+        "id": "flesh",
+        "label": "without the core",
+        "verdict": "watch",
+        "why": "The ASPCA lists apple among the foods that dogs can have in small, plain pieces."
+      },
+      {
+        "id": "core",
+        "label": "and the core too",
+        "verdict": "today",
+        "why": "A core can make him choke or get stuck, and the seeds hold a little cyanide. A couple of seeds are unlikely to cause a problem."
+      },
+      {
+        "id": "seeds",
+        "label": "and a lot of the seeds",
+        "verdict": "now",
+        "why": "A lot of chewed apple seeds can release cyanide."
+      },
+      {
+        "id": "unknown",
+        "label": "but I don’t know which part",
+        "verdict": "now",
+        "why": "A lot of chewed seeds can release cyanide, so we have to assume the worse case."
+      }
+    ]
   },
-  "why": "The ASPCA lists it among the foods that dogs can have in small, plain pieces. A couple of seeds are unlikely to cause a problem, but a whole core can make him choke.",
-  "signs": "Vomiting, diarrhoea, gagging or a swollen belly.",
+  "why": "The fruit is a small problem. The core and the seeds are a larger one.",
+  "signs": "Gagging, vomiting, trouble breathing, wide pupils, bright red gums or no stools.",
   "onset": null,
   "sources": [
     {
@@ -20,6 +45,12 @@
       "title": "ASPCA, Pet Parents: Beware of These Four Fall Toxins",
       "url": "https://www.aspca.org/news/pet-parents-beware-these-four-fall-toxins",
       "quote": "if your dog were to ingest a couple of apple seeds, its unlikely to cause a problem.",
+      "checked": "2026-12-23"
+    },
+    {
+      "title": "ASPCA, Toxic and Non-toxic Plants: Apple",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/apple",
+      "quote": "Stems, leaves, seeds contain cyanide, particularly toxic in the process of wilting: brick red mucous membranes, dilated pupils, difficulty breathing, panting, shock.",
       "checked": "2026-12-23"
     }
   ]

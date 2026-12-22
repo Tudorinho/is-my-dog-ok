@@ -3,29 +3,48 @@
   "aliases": ["white chocolate chips"],
   "group": "food",
   "rule": {
-    "kind": "dose",
-    "mgPerGram": 0.04
+    "kind": "choice",
+    "options": [
+      {
+        "id": "small",
+        "label": "a small piece",
+        "verdict": "watch",
+        "why": "White chocolate has almost none of the stimulants in darker chocolate, but it is fatty."
+      },
+      {
+        "id": "lots",
+        "label": "and a lot of it",
+        "verdict": "now",
+        "why": "White chocolate is very fatty, and a lot of fat can inflame his pancreas."
+      },
+      {
+        "id": "unknown",
+        "label": "but I don’t know how much",
+        "verdict": "now",
+        "why": "A lot of fat can inflame his pancreas, so we have to assume the worse case."
+      }
+    ]
   },
-  "why": "White chocolate has almost none of the stimulants in darker chocolate.",
-  "signs": "Vomiting, diarrhoea, unusual thirst, restlessness, a racing heart, or seizures.",
-  "onset": "Usually within 6 to 12 hours. In severe cases it can last up to 72 hours.",
+  "why": "White chocolate has almost no stimulants, but a lot of fat.",
+  "signs": "Vomiting, belly pain, a hunched back, diarrhoea, no appetite or tiredness.",
+  "onset": "Often one to four days after a fatty meal.",
   "sources": [
     {
       "title": "Merck Veterinary Manual, Chocolate Toxicosis in Animals",
       "url": "https://www.merckvetmanual.com/toxicology/food-hazards/chocolate-toxicosis-in-animals",
-      "quote": "may occur in dogs ingesting 20 mg/kg",
+      "quote": "White chocolate is a negligible source of methylxanthines",
       "checked": "2026-12-23"
     },
     {
       "title": "Merck Veterinary Manual, Chocolate Toxicosis in Animals",
       "url": "https://www.merckvetmanual.com/toxicology/food-hazards/chocolate-toxicosis-in-animals",
-      "quote": "severe clinical signs and death may occur at much lower doses, and individual susceptibility to methylxanthines varies",
+      "quote": "The high fat content of chocolate products also may trigger pancreatitis in susceptible animals",
       "checked": "2026-12-23"
     },
     {
-      "title": "Merck Veterinary Manual, Chocolate Toxicosis in Animals",
-      "url": "https://www.merckvetmanual.com/toxicology/food-hazards/chocolate-toxicosis-in-animals",
-      "quote": "Clinical signs of chocolate toxicosis usually occur within 6–12 hours after ingestion",
+      "title": "Pet Poison Helpline, Table Food Dogs Should Not Eat",
+      "url": "https://www.petpoisonhelpline.com/pet-safety-tips/is-table-food-poisonous-for-dogs/",
+      "quote": "it can result in a gastroenteritis (such as a mild vomiting or diarrhea) to a severe, fatal pancreatitis",
       "checked": "2026-12-23"
     }
   ]

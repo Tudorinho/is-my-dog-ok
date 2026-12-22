@@ -3,17 +3,42 @@
   "aliases": ["banana", "banana peel"],
   "group": "food",
   "rule": {
-    "kind": "fixed",
-    "verdict": "watch"
+    "kind": "choice",
+    "options": [
+      {
+        "id": "flesh",
+        "label": "without the peel",
+        "verdict": "watch",
+        "why": "The ASPCA lists banana among the foods that dogs can have in small, plain pieces."
+      },
+      {
+        "id": "peel",
+        "label": "and the peel too",
+        "verdict": "today",
+        "why": "The ASPCA says to remove the peel. We found no good source on what happens when a dog eats it, so ask your vet."
+      },
+      {
+        "id": "unknown",
+        "label": "but I don’t know which part",
+        "verdict": "today",
+        "why": "We found no good source on that part, so we have to assume the worse case."
+      }
+    ]
   },
-  "why": "The ASPCA lists it among the foods that dogs can have in small, plain pieces. The peel is hard to digest.",
-  "signs": "Vomiting, diarrhoea, gagging or a swollen belly.",
+  "why": "The fruit is a small problem. Ask your vet about the peel.",
+  "signs": "Gagging, vomiting, belly pain, no appetite or no stools.",
   "onset": null,
   "sources": [
     {
       "title": "ASPCA, Sharing is Caring: Foods You Can Safely Share with Your Pet",
       "url": "https://www.aspca.org/news/sharing-caring-foods-you-can-safely-share-your-pet",
       "quote": "Apples, bananas, cucumbers, pineapple, cantaloupe, blueberries, strawberries and kiwi are all okay to give to your pet.",
+      "checked": "2026-12-23"
+    },
+    {
+      "title": "ASPCA, Sharing is Caring: Foods You Can Safely Share with Your Pet",
+      "url": "https://www.aspca.org/news/sharing-caring-foods-you-can-safely-share-your-pet",
+      "quote": "as well as removing any seeds, cores, stems or peels",
       "checked": "2026-12-23"
     }
   ]

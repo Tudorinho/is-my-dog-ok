@@ -1,4 +1,4 @@
-import { useState, type ReactNode } from "react";
+import { useEffect, useState, type ReactNode } from "react";
 import { BREEDS } from "../dog/breeds";
 import { DOSE } from "../engine/decide";
 import type { Answer } from "../engine/types";
@@ -11,7 +11,8 @@ const TITLES = { watch: "Watch him", today: "Call your vet today", now: "Call no
 export const NOTE =
   "This information comes from published sources but has not been verified by a vet. It does not replace one. If you are worried, call.";
 
-const number = (value: number) => value.toLocaleString("en", { maximumFractionDigits: value < 10 ? 1 : 0 });
+/** Rounded down, so that the number shown never reaches a limit that the dose has not. */
+const number = (value: number) => (Math.floor(value * 10) / 10).toLocaleString("en", { minimumFractionDigits: 1 });
 
 function explain({ verdict, reason, mgPerKg = 0 }: Answer, { state }: Model): string {
   switch (reason) {
@@ -41,6 +42,8 @@ function missing({ state, grams, kg }: Model): string {
   const rule = state.food?.rule;
   if (!rule) return "Choose what he ate and you will see how urgent it is, and who to call.";
   if (rule.kind === "choice") return "One more thing: choose what fits best in the sentence.";
+  if ((state.amount.trim() && !grams) || (state.weight.trim() && !kg))
+    return "Type each number on its own, such as 12 or 2.5.";
   if (!grams && !kg) return "Add how much he ate and what he weighs.";
   return grams ? "Add what he weighs." : "Add how much he ate.";
 }
@@ -154,13 +157,24 @@ function Tell({ model }: { model: Model }) {
         {state.food?.rule.kind !== "dose" && (
           <input
             aria-label={`His weight in ${state.weightUnit === "kg" ? "kilograms" : "pounds"}, for the call`}
-            placeholder={`Weight, ${state.weightUnit}`}
+            placeholder="Weight"
             inputMode="decimal"
             maxLength={6}
             value={state.weight}
             onChange={(event) => set({ weight: event.target.value })}
-            className={`${field} w-32 placeholder:text-ink`}
+            className={`${field} w-24 placeholder:text-ink`}
           />
+        )}
+        {state.food?.rule.kind !== "dose" && (
+          <select
+            aria-label="Unit for his weight"
+            value={state.weightUnit}
+            onChange={(event) => set({ weightUnit: event.target.value === "lb" ? "lb" : "kg" })}
+            className={field}
+          >
+            <option>kg</option>
+            <option>lb</option>
+          </select>
         )}
         <button
           type="button"
@@ -232,7 +246,7 @@ function DoseTable({ label, mgPerGram }: { label: string; mgPerGram: number }) {
           {WEIGHTS.map((kg) => (
             <tr key={kg} className="border-b border-ink/25">
               <th scope="row" className="py-2 font-medium">
-                {kg} kg
+                {kg} kg ({Math.floor(kg / 0.45359237)} lb)
               </th>
               <td>{from(DOSE.today, kg)}</td>
               <td>{from(DOSE.now, kg)}</td>
@@ -244,22 +258,43 @@ function DoseTable({ label, mgPerGram }: { label: string; mgPerGram: number }) {
   );
 }
 
+function useSettled(text: string): string {
+  const [settled, setSettled] = useState("");
+  useEffect(() => {
+    const timer = setTimeout(() => setSettled(text), 900);
+    return () => clearTimeout(timer);
+  }, [text]);
+  return settled;
+}
+
 export function Result({ model }: { model: Model }) {
   const { state, answer, set } = model;
   const { food } = state;
   const title = answer && (answer.reason === "unknown-food" ? "Call your vet and ask" : TITLES[answer.verdict]);
 
+  // Read out only once the typing stops, so that half a number is never announced as an answer.
+  const spoken = useSettled(answer ? `${title}. ${explain(answer, model)}` : missing(model));
+
   return (
     <section aria-label="Answer" className="flex-1 bg-table text-ink">
+      <p role="status" className="sr-only">
+        {spoken}
+      </p>
       <div className="page-x grid gap-x-16 gap-y-10 py-[clamp(1.75rem,4vw,3.25rem)] lg:grid-cols-[1.1fr_1fr]">
         <div>
-          <div role="status">
+          <div>
             {answer ? (
               <>
                 <h2 className="mb-3 font-display text-[clamp(2.5rem,5vw,4.75rem)] leading-[1.03] font-normal tracking-[-0.02em]">
                   {title}
                 </h2>
                 <p className="max-w-[36ch] text-[1.35rem] leading-snug">{explain(answer, model)}</p>
+                {answer.mgPerKg !== undefined && <p className="mt-3 max-w-[52ch]">{food?.why}</p>}
+                {answer.verdict === "watch" && answer.reason === "dose" && (
+                  <p className="mt-3 max-w-[52ch]">
+                    Chocolate is also fatty, and a lot of fat can inflame his pancreas.
+                  </p>
+                )}
               </>
             ) : (
               <p className="max-w-[36ch] text-[1.35rem] leading-snug">{missing(model)}</p>
@@ -277,9 +312,10 @@ export function Result({ model }: { model: Model }) {
               ))}
             </dl>
           )}
-          {answer && answer.verdict !== "watch" && (
-            <Calls country={state.country} onCountry={(country) => set({ country })} />
+          {answer?.verdict === "watch" && (
+            <h3 className="mt-10 font-display text-2xl font-normal">If you are still worried</h3>
           )}
+          {answer && <Calls country={state.country} onCountry={(country) => set({ country })} />}
           {answer && answer.verdict !== "now" && (
             <p className="mt-6 max-w-[52ch]">
               Call anyway if he is a puppy, old, pregnant or ill, if he takes medicine, or if he ate more than one
@@ -291,7 +327,7 @@ export function Result({ model }: { model: Model }) {
         {answer && (
           <div className="grid content-start gap-7">
             {answer.mgPerKg !== undefined && <DoseScale mgPerKg={answer.mgPerKg} />}
-            {answer.verdict !== "watch" && <Tell model={model} />}
+            {answer.verdict !== "watch" && <Tell key={food?.id ?? state.other} model={model} />}
             {food && !(answer.reason === "unwell") && (
               <section>
                 <Heading>What to look for</Heading>

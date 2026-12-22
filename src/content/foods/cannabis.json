@@ -1,6 +1,6 @@
 {
   "label": "cannabis",
-  "aliases": ["weed", "marijuana", "edibles", "hash", "THC", "a joint", "pot brownie"],
+  "aliases": ["weed", "marijuana", "edibles", "hash", "THC", "a joint", "pot brownie", "pot"],
   "group": "poison",
   "rule": {
     "kind": "fixed",

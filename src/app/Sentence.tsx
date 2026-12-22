@@ -102,20 +102,24 @@ export function Sentence({ foods, model }: { foods: FoodEntry[]; model: ReturnTy
         </Line>
         <Line>
           He ate{" "}
-          <FoodPicker foods={foods} label={state.other ?? food?.label ?? "something"} onPick={eat} onOther={eatOther} />
-          {dose || rule?.kind === "choice" ? "," : "."}
+          <FoodPicker
+            foods={foods}
+            label={state.other ?? food?.label ?? "something"}
+            end={dose || rule?.kind === "choice" ? "," : "."}
+            onPick={eat}
+            onOther={eatOther}
+          />
         </Line>
         {rule?.kind === "choice" && (
           <Line>
             <Pick
               label="Tell us more"
-              shown={chosen?.label ?? "choose how"}
+              shown={`${chosen?.label ?? "choose how"}.`}
               value={state.choice ?? ""}
               placeholder="Choose what fits"
               options={rule.options}
               onPick={(choice) => set({ choice })}
             />
-            .
           </Line>
         )}
         {dose && (
@@ -185,7 +189,7 @@ export function Sentence({ foods, model }: { foods: FoodEntry[]; model: ReturnTy
             label="Not sure of his weight?"
             shown="Not sure of his weight?"
             value=""
-            placeholder="Choose his size. We count the lightest dog in it."
+            placeholder="Choose his size. Under 2 kg, type his weight."
             options={SIZES}
             onPick={(id) => {
               const size = SIZES.find((known) => known.id === id);

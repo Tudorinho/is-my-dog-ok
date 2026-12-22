@@ -1,6 +1,6 @@
 {
   "label": "grapes",
-  "aliases": ["grape", "red grapes", "grape juice"],
+  "aliases": ["grape", "red grapes", "grape juice", "grape jelly", "grape seeds"],
   "group": "food",
   "rule": {
     "kind": "fixed",

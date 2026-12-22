@@ -17,10 +17,10 @@ export const toKg = (value: number, unit: WeightUnit): number => (unit === "lb" 
 
 /** For owners who do not know the weight. Each size counts as its lightest dog. */
 export const SIZES = [
-  { id: "tiny", label: "Tiny, 2 to 5 kg", kg: 2 },
-  { id: "small", label: "Small, 5 to 10 kg", kg: 5 },
-  { id: "medium", label: "Medium, 10 to 25 kg", kg: 10 },
-  { id: "large", label: "Large, over 25 kg", kg: 25 },
+  { id: "tiny", label: "Tiny, 2 to 5 kg (4 to 11 lb)", kg: 2 },
+  { id: "small", label: "Small, 5 to 10 kg (11 to 22 lb)", kg: 5 },
+  { id: "medium", label: "Medium, 10 to 25 kg (22 to 55 lb)", kg: 10 },
+  { id: "large", label: "Large, over 25 kg (55 lb)", kg: 25 },
 ] as const;
 
 export const AMOUNTS = [

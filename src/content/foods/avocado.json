@@ -1,6 +1,6 @@
 {
   "label": "avocado",
-  "aliases": ["guacamole", "avocado skin"],
+  "aliases": ["avocado skin"],
   "group": "food",
   "rule": {
     "kind": "choice",
@@ -9,7 +9,7 @@
         "id": "flesh",
         "label": "only the soft part",
         "verdict": "today",
-        "why": "Avocado can make dogs vomit, and it is fatty. Guacamole often holds onion or garlic, so search for those too."
+        "why": "Avocado can make dogs vomit, and it is fatty. For guacamole, search for that instead: it often holds onion or garlic."
       },
       {
         "id": "stone",

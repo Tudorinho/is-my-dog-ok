@@ -1,6 +1,18 @@
 {
   "label": "a cooked bone",
-  "aliases": ["cooked bones", "chicken bone", "chicken bones", "rib bone", "T-bone", "turkey carcass", "fish bones"],
+  "aliases": [
+    "cooked bones",
+    "chicken bone",
+    "chicken bones",
+    "rib bone",
+    "T-bone",
+    "turkey carcass",
+    "fish bones",
+    "steak bone",
+    "lamb bone",
+    "pork bone",
+    "ham bone"
+  ],
   "group": "object",
   "rule": {
     "kind": "fixed",

@@ -1,0 +1,26 @@
+{
+  "label": "soap or shampoo",
+  "aliases": ["soap", "shampoo", "bar of soap", "washing-up liquid", "dish soap", "hand soap", "conditioner"],
+  "group": "poison",
+  "rule": {
+    "kind": "fixed",
+    "verdict": "today"
+  },
+  "why": "Mild soaps usually cause no more than an upset stomach. For dishwasher tablets, laundry pods or bleach, search for those instead.",
+  "signs": "Drooling, vomiting or diarrhoea. Coughing or trouble breathing is an emergency.",
+  "onset": null,
+  "sources": [
+    {
+      "title": "Merck Veterinary Manual, Toxicoses From Household Cleaners and Personal Care Products in Animals",
+      "url": "https://www.merckvetmanual.com/toxicology/toxicoses-from-household-hazards/toxicoses-from-household-cleaners-and-personal-care-products-in-animals",
+      "quote": "Exposures to products containing anionic and nonionic detergents generally cause mild GI irritation.",
+      "checked": "2026-12-23"
+    },
+    {
+      "title": "Merck Veterinary Manual, Toxicoses From Household Cleaners and Personal Care Products in Animals",
+      "url": "https://www.merckvetmanual.com/toxicology/toxicoses-from-household-hazards/toxicoses-from-household-cleaners-and-personal-care-products-in-animals",
+      "quote": "Nausea, vomiting, and diarrhea are the most common clinical signs of toxicoses from detergents, soaps, or shampoos.",
+      "checked": "2026-12-23"
+    }
+  ]
+}

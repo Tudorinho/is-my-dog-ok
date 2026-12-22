@@ -10,7 +10,13 @@
     "mince pie",
     "hot cross bun",
     "stollen",
-    "panettone"
+    "panettone",
+    "raisin bread",
+    "Christmas cake",
+    "raisin cookies",
+    "chocolate raisins",
+    "granola",
+    "bagel with raisins"
   ],
   "group": "food",
   "rule": {

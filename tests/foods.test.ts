@@ -40,8 +40,17 @@ describe("the list", () => {
   it.each([
     ["nutella", "chocolate-spread"],
     ["dark choc", "dark-chocolate"],
-    // The stronger one comes first, in case he ate that.
-    ["chocolate", "dark-chocolate"],
+    ["chocolate", "unknown-chocolate"],
+    ["chocolate bar", "unknown-chocolate"],
+    ["a grape", "grapes"],
+    ["raisin loaf", "raisins"],
+    ["rasins", "raisins"],
+    ["ibuprofin", "ibuprofen"],
+    ["avacado", "avocado"],
+    ["guacamole", "onion"],
+    ["pot", "cannabis"],
+    ["steak bone", "cooked-bone"],
+    ["christmas cake", "raisins"],
     ["advil", "ibuprofen"],
     ["tylenol", "paracetamol"],
     ["gum", "xylitol"],
@@ -50,6 +59,15 @@ describe("the list", () => {
     ["weed", "cannabis"],
     ["homework", "homework"],
   ])("finds %s", (query, id) => expect(searchFoods(foods, query)[0]?.id).toBe(id));
+});
+
+it("never offers a mild answer first for words it only half understands", () => {
+  for (const query of ["choclate", "onion bread", "lamb bones", "moldy bread", "some raisin toast"]) {
+    const first = searchFoods(foods, query)[0];
+    expect(first && urgency(first, { choice: "unknown", grams: "unknown" }), query).toBe(VERDICTS.indexOf("now"));
+  }
+  expect(searchFoods(foods, "berries").map((food) => food.id)).not.toContain("berries");
+  expect(searchFoods(foods, "granite")).toEqual([]);
 });
 
 describe.each(foods.map((food) => [food.id, food] as const))("%s", (_, food) => {

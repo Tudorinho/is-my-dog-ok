@@ -10,7 +10,17 @@
     "inhaler",
     "painkillers",
     "vitamins",
-    "someone’s pills"
+    "someone’s pills",
+    "Benadryl",
+    "melatonin",
+    "gabapentin",
+    "tramadol",
+    "birth control pill",
+    "Sudafed",
+    "cough syrup",
+    "sleep aid",
+    "steroid cream",
+    "diabetes tablets"
   ],
   "group": "poison",
   "rule": {

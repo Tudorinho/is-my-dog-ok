@@ -10,7 +10,12 @@
     "mints",
     "toothpaste",
     "sweetener",
-    "gum"
+    "gum",
+    "candy",
+    "sweets",
+    "mouthwash",
+    "protein bar",
+    "vitamin gummies"
   ],
   "group": "food",
   "rule": {

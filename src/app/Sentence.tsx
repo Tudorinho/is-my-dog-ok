@@ -1,48 +1,11 @@
 import type { ReactNode } from "react";
 import type { FoodEntry } from "../content/schema";
 import { BREEDS, type BreedId } from "../dog/breeds";
+import { DogHead } from "../dog/Dog";
 import { AMOUNTS, SIZES } from "../engine/units";
+import { Dropdown } from "./Dropdown";
 import { FoodPicker } from "./FoodPicker";
 import type { useCase } from "./useCase";
-
-interface Option {
-  id: string;
-  label: string;
-}
-
-/** A blank that opens the device's own list, with the chosen words set in the sentence. */
-function Pick(props: {
-  label: string;
-  shown: string;
-  value: string;
-  options: readonly Option[];
-  placeholder?: string;
-  onPick: (id: string) => void;
-  className?: string;
-}) {
-  return (
-    <span className={props.className ?? "slot"}>
-      <span aria-hidden="true">{props.shown}</span>
-      <select
-        aria-label={props.label}
-        value={props.value}
-        onChange={(event) => props.onPick(event.target.value)}
-        className="absolute inset-0 h-full w-full cursor-pointer text-base text-ink opacity-0"
-      >
-        {props.placeholder && (
-          <option value="" disabled>
-            {props.placeholder}
-          </option>
-        )}
-        {props.options.map((option) => (
-          <option key={option.id} value={option.id}>
-            {option.label}
-          </option>
-        ))}
-      </select>
-    </span>
-  );
-}
 
 /** A number that is as wide as its digits. */
 function Number(props: { label: string; value: string; placeholder: string; onType: (text: string) => void }) {
@@ -74,10 +37,10 @@ const Keep = ({ children }: { children: ReactNode }) => <span className="whitesp
 const breeds = Object.entries<{ name: string; option?: string }>(BREEDS).map(([id, breed]) => ({
   id,
   label: breed.option ?? breed.name,
+  icon: <DogHead breed={id as BreedId} />,
 }));
 const units = (...ids: string[]) => ids.map((id) => ({ id, label: id }));
-const helper =
-  "relative inline-block rounded underline underline-offset-4 focus-within:outline-3 focus-within:outline-offset-2";
+const helper = "rounded underline underline-offset-4";
 
 export function Sentence({ foods, model }: { foods: FoodEntry[]; model: ReturnType<typeof useCase> }) {
   const { state, set, eat, eatOther } = model;
@@ -91,13 +54,15 @@ export function Sentence({ foods, model }: { foods: FoodEntry[]; model: ReturnTy
       <div className="font-display text-[clamp(2.2rem,4.4vw,4.4rem)] leading-[1.18] font-normal tracking-[-0.02em]">
         <Line>
           Is my{" "}
-          <Pick
+          <Dropdown
+            className="slot"
             label="His breed"
-            shown={BREEDS[state.breed].name}
             value={state.breed}
             options={breeds}
             onPick={(breed) => set({ breed: breed as BreedId })}
-          />{" "}
+          >
+            {BREEDS[state.breed].name}
+          </Dropdown>{" "}
           OK?
         </Line>
         <Line>
@@ -112,14 +77,19 @@ export function Sentence({ foods, model }: { foods: FoodEntry[]; model: ReturnTy
         </Line>
         {rule?.kind === "choice" && (
           <Line>
-            <Pick
+            <Dropdown
+              className="slot"
               label="Tell us more"
-              shown={`${chosen?.label ?? "choose how"}.`}
               value={state.choice ?? ""}
-              placeholder="Choose what fits"
-              options={rule.options}
+              hint="Choose what fits"
+              options={rule.options.map(({ id, label }) => ({
+                id,
+                label: label.charAt(0).toUpperCase() + label.slice(1),
+              }))}
               onPick={(choice) => set({ choice })}
-            />
+            >
+              {`${chosen?.label ?? "choose how"}.`}
+            </Dropdown>
           </Line>
         )}
         {dose && (
@@ -133,13 +103,16 @@ export function Sentence({ foods, model }: { foods: FoodEntry[]; model: ReturnTy
                   placeholder={state.amountUnknown ? "?" : "0"}
                   onType={(amount) => set({ amount, amountUnknown: false })}
                 />{" "}
-                <Pick
+                <Dropdown
+                  chevron={false}
+                  className="slot"
                   label="Unit for the amount"
-                  shown={state.amountUnit}
                   value={state.amountUnit}
                   options={units("g", "oz")}
                   onPick={(unit) => set({ amountUnit: unit === "oz" ? "oz" : "g" })}
-                />
+                >
+                  {state.amountUnit}
+                </Dropdown>
                 .
               </Keep>
             </Line>
@@ -152,13 +125,16 @@ export function Sentence({ foods, model }: { foods: FoodEntry[]; model: ReturnTy
                   placeholder="0"
                   onType={(weight) => set({ weight })}
                 />{" "}
-                <Pick
+                <Dropdown
+                  chevron={false}
+                  className="slot"
                   label="Unit for his weight"
-                  shown={state.weightUnit}
                   value={state.weightUnit}
                   options={units("kg", "lb")}
                   onPick={(unit) => set({ weightUnit: unit === "lb" ? "lb" : "kg" })}
-                />
+                >
+                  {state.weightUnit}
+                </Dropdown>
                 .
               </Keep>
             </Line>
@@ -168,12 +144,11 @@ export function Sentence({ foods, model }: { foods: FoodEntry[]; model: ReturnTy
 
       {dose && (
         <p className="mt-4 flex flex-wrap gap-x-6 gap-y-2 text-base">
-          <Pick
+          <Dropdown
             className={helper}
             label="Not sure how much?"
-            shown="Not sure how much?"
             value=""
-            placeholder="Choose the closest, or the larger one"
+            hint="Choose the closest, or the larger one"
             options={[...AMOUNTS, { id: "unknown", label: "I don’t know" }]}
             onPick={(id) => {
               const amount = AMOUNTS.find((known) => known.id === id);
@@ -183,19 +158,22 @@ export function Sentence({ foods, model }: { foods: FoodEntry[]; model: ReturnTy
                   : { amount: "", amountUnknown: true },
               );
             }}
-          />
-          <Pick
+          >
+            Not sure how much?
+          </Dropdown>
+          <Dropdown
             className={helper}
             label="Not sure of his weight?"
-            shown="Not sure of his weight?"
             value=""
-            placeholder="Choose his size. Under 2 kg, type his weight."
+            hint="Choose his size. Under 2 kg, type his weight."
             options={SIZES}
             onPick={(id) => {
               const size = SIZES.find((known) => known.id === id);
               if (size) set({ weight: String(size.kg), weightUnit: "kg" });
             }}
-          />
+          >
+            Not sure of his weight?
+          </Dropdown>
         </p>
       )}
 

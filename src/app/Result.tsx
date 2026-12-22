@@ -3,6 +3,7 @@ import { BREEDS } from "../dog/breeds";
 import { DOSE } from "../engine/decide";
 import type { Answer } from "../engine/types";
 import { COUNTRIES, LINES, VET_SEARCH } from "../lib/lines";
+import { Dropdown } from "./Dropdown";
 import type { useCase } from "./useCase";
 
 type Model = ReturnType<typeof useCase>;
@@ -133,17 +134,15 @@ function Tell({ model }: { model: Model }) {
         “{text}”
       </p>
       <div className="mt-3 flex flex-wrap items-center gap-2 text-base">
-        <select
-          aria-label="When he ate it"
+        <Dropdown
+          label="When he ate it"
           value={when}
-          onChange={(event) => setWhen(event.target.value)}
+          options={WHEN.map((option) => ({ id: option, label: option.charAt(0).toUpperCase() + option.slice(1) }))}
+          onPick={setWhen}
           className={field}
         >
-          <option value="">When?</option>
-          {WHEN.map((option) => (
-            <option key={option}>{option}</option>
-          ))}
-        </select>
+          {when ? when.charAt(0).toUpperCase() + when.slice(1) : "When?"}
+        </Dropdown>
         {!measured && (
           <input
             aria-label="How much he ate, for the call"
@@ -166,15 +165,15 @@ function Tell({ model }: { model: Model }) {
           />
         )}
         {state.food?.rule.kind !== "dose" && (
-          <select
-            aria-label="Unit for his weight"
+          <Dropdown
+            label="Unit for his weight"
             value={state.weightUnit}
-            onChange={(event) => set({ weightUnit: event.target.value === "lb" ? "lb" : "kg" })}
+            options={["kg", "lb"].map((unit) => ({ id: unit, label: unit }))}
+            onPick={(unit) => set({ weightUnit: unit === "lb" ? "lb" : "kg" })}
             className={field}
           >
-            <option>kg</option>
-            <option>lb</option>
-          </select>
+            {state.weightUnit}
+          </Dropdown>
         )}
         <button
           type="button"

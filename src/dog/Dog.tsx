@@ -169,6 +169,15 @@ function Face({ look, mood, holding }: { look: Look; mood: Mood; holding: Holdin
 
 export type Holding = "crumbs" | "paper" | null;
 
+/** A small portrait, for the list of breeds. */
+export function DogHead({ breed }: { breed: BreedId }) {
+  return (
+    <svg viewBox="40 0 620 460" className="w-11 shrink-0" aria-hidden="true">
+      <Face look={BREEDS[breed].look} mood="idle" holding={null} />
+    </svg>
+  );
+}
+
 export function Dog({ breed, mood, holding }: { breed: BreedId; mood: Mood; holding: Holding }) {
   const svg = useRef<SVGSVGElement>(null);
   const shown = useDogMotion(svg, breed, mood);

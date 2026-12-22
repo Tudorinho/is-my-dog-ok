@@ -65,8 +65,25 @@ html[data-verdict="now"] {
   }
 }
 
+/* Lists that open over the page. */
+.dropdown {
+  box-shadow:
+    0 0 0 1px rgb(51 23 15 / 0.12),
+    0 12px 32px rgb(20 10 5 / 0.35);
+  animation: open 0.14s ease-out;
+  scrollbar-width: thin;
+}
+
+@keyframes open {
+  from {
+    opacity: 0;
+    transform: translateY(-4px);
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   * {
+    animation: none !important;
     transition: none !important;
   }
 }

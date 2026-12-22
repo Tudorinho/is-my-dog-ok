@@ -44,7 +44,7 @@ export function App({ foods, initialFood, home }: Props) {
   return (
     <main className="flex flex-1 flex-col" data-ready={state.ready}>
       <h1 className="sr-only">{pageTitle(state.food)}</h1>
-      <div className="page-x grid flex-1 items-end gap-x-5 pt-4 md:grid-cols-[minmax(0,1.2fr)_minmax(0,1fr)]">
+      <div className="page-x grid flex-1 items-end gap-x-5 pt-4 md:grid-cols-[minmax(0,1.35fr)_minmax(0,1fr)]">
         <div className="self-center pb-8">
           <Sentence foods={foods} model={model} />
         </div>

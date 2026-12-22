@@ -1,6 +1,7 @@
 import { useId, useMemo, useRef, useState, type KeyboardEvent } from "react";
 import type { FoodEntry } from "../content/schema";
 import { searchFoods } from "../engine/search";
+import { Chevron } from "./Dropdown";
 import { GROUPS } from "../lib/groups";
 
 interface Props {
@@ -72,12 +73,13 @@ export function FoodPicker({ foods, label, end, onPick, onOther }: Props) {
 
   return (
     <>
-      <button type="button" className="slot text-left" aria-haspopup="dialog" onClick={open}>
+      <button type="button" className="group slot text-left" aria-haspopup="dialog" onClick={open}>
         <span className="sr-only">What he ate: </span>
         {label}
         <span aria-hidden="true" className="text-cream">
           {end}
         </span>
+        <Chevron />
       </button>
       <dialog
         ref={dialog}

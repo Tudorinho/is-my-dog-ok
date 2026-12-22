@@ -1,0 +1,26 @@
+{
+  "label": "salt",
+  "aliases": ["table salt", "sea salt", "rock salt", "sea water", "soy sauce", "stock cube", "road salt"],
+  "group": "food",
+  "rule": {
+    "kind": "fixed",
+    "verdict": "now"
+  },
+  "why": "Half a teaspoon of salt can make a small dog ill, and a little more can kill him.",
+  "signs": "Thirst, vomiting, diarrhoea, wobbling, trembling or seizures.",
+  "onset": null,
+  "sources": [
+    {
+      "title": "FDA, Keep Your Dogs and Cats Safe From Holiday Hazards",
+      "url": "https://www.fda.gov/consumers/consumer-updates/keep-your-dogs-and-cats-safe-holiday-hazards",
+      "quote": "A 10-pound pet can get sick after eating just ½ teaspoon of table salt, and 1 ½ teaspoons of salt can be fatal.",
+      "checked": "2026-12-23"
+    },
+    {
+      "title": "ASPCA, People Foods to Avoid Feeding Your Pets",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/people-foods-avoid-feeding-your-pets",
+      "quote": "Signs of salt toxicity can include vomiting, diarrhea, depression, tremors, seizures and even death.",
+      "checked": "2026-12-23"
+    }
+  ]
+}

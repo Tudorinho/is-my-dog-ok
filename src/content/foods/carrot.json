@@ -1,0 +1,26 @@
+{
+  "label": "a carrot",
+  "aliases": ["carrots", "baby carrots", "green beans", "broccoli", "cauliflower", "celery", "pumpkin"],
+  "group": "food",
+  "rule": {
+    "kind": "fixed",
+    "verdict": "watch"
+  },
+  "why": "The ASPCA lists it as a good snack. A large piece can make him choke.",
+  "signs": "Vomiting, diarrhoea, gagging or a swollen belly.",
+  "onset": null,
+  "sources": [
+    {
+      "title": "ASPCA, Sharing is Caring: Foods You Can Safely Share with Your Pet",
+      "url": "https://www.aspca.org/news/sharing-caring-foods-you-can-safely-share-your-pet",
+      "quote": "Veggies such as carrots, celery, broccoli, green beans, cauliflower or cooked (canned) pumpkin are all good snack options.",
+      "checked": "2026-12-23"
+    },
+    {
+      "title": "ASPCA, Sharing is Caring: Foods You Can Safely Share with Your Pet",
+      "url": "https://www.aspca.org/news/sharing-caring-foods-you-can-safely-share-your-pet",
+      "quote": "cut vegetables into small bite size pieces to avoid any choking hazards",
+      "checked": "2026-12-23"
+    }
+  ]
+}

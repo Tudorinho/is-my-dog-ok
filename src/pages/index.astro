@@ -1,0 +1,22 @@
+---
+import { App } from "../app/App";
+import Page from "../layouts/Page.astro";
+import { allFoods } from "../lib/foods";
+import { path } from "../lib/path";
+import { pageTitle } from "../lib/titles";
+
+const foods = await allFoods();
+---
+
+<Page title={pageTitle(null)} description="Tell us what your dog ate and see how urgent it is, why, and who to call.">
+  <App client:load foods={foods} initialFood={null} home={path()} />
+  <noscript>
+    <p class="page-x bg-table py-6 text-ink">
+      The sentence above needs JavaScript.{" "}
+      <a class="underline" href={path("foods/")}>
+        Choose from the full list
+      </a>{" "}
+      instead.
+    </p>
+  </noscript>
+</Page>

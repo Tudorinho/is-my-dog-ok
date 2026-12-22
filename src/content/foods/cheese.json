@@ -1,0 +1,45 @@
+{
+  "label": "cheese",
+  "aliases": ["cheddar", "mozzarella", "cream cheese", "feta"],
+  "group": "food",
+  "rule": {
+    "kind": "choice",
+    "options": [
+      {
+        "id": "small",
+        "label": "a small piece",
+        "verdict": "watch",
+        "why": "A small cube of plain cheese is a common treat."
+      },
+      {
+        "id": "lots",
+        "label": "and a lot of it",
+        "verdict": "today",
+        "why": "Cheese is fatty and salty, and a lot of it can make him ill."
+      },
+      {
+        "id": "unknown",
+        "label": "but I don’t know how much",
+        "verdict": "today",
+        "why": "A lot of cheese can make him ill, so we have to assume the worse case."
+      }
+    ]
+  },
+  "why": "It depends on how much. For blue cheese, search for that instead.",
+  "signs": "Vomiting, diarrhoea, belly pain or no appetite.",
+  "onset": null,
+  "sources": [
+    {
+      "title": "ASPCA, Sharing is Caring: Foods You Can Safely Share with Your Pet",
+      "url": "https://www.aspca.org/news/sharing-caring-foods-you-can-safely-share-your-pet",
+      "quote": "A small cube of cheese is a great snack",
+      "checked": "2026-12-23"
+    },
+    {
+      "title": "ASPCA, Sharing is Caring: Foods You Can Safely Share with Your Pet",
+      "url": "https://www.aspca.org/news/sharing-caring-foods-you-can-safely-share-your-pet",
+      "quote": "too much can lead to digestive upset",
+      "checked": "2026-12-23"
+    }
+  ]
+}

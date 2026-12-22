@@ -1,0 +1,26 @@
+{
+  "label": "a wild mushroom",
+  "aliases": ["toadstool", "mushroom from the garden", "mushrooms", "magic mushrooms"],
+  "group": "food",
+  "rule": {
+    "kind": "fixed",
+    "verdict": "now"
+  },
+  "why": "Some wild mushrooms can kill a dog, and it takes a specialist to tell them apart. Take a photo of it.",
+  "signs": "Vomiting, diarrhoea, drooling, wobbling, trembling or yellow gums.",
+  "onset": "From 15 minutes to 24 hours. With the worst kinds he may seem to recover first.",
+  "sources": [
+    {
+      "title": "Pet Poison Helpline, Mushrooms Is Toxic To Dogs",
+      "url": "https://www.petpoisonhelpline.com/poison/mushrooms/",
+      "quote": "all mushroom ingestions by pets should be considered toxic unless a specialist can accurately and quickly identify the mushroom as non-toxic",
+      "checked": "2026-12-23"
+    },
+    {
+      "title": "Merck Veterinary Manual, Toxin Latent Period >6 Hours After Ingestion of Mushrooms",
+      "url": "https://www.merckvetmanual.com/toxicology/poisonous-mushrooms/toxin-latent-period-6-hours-after-ingestion-of-mushrooms",
+      "quote": "False recovery (up to 24–48 hours after ingestion), in which the animal appears to have recovered",
+      "checked": "2026-12-23"
+    }
+  ]
+}

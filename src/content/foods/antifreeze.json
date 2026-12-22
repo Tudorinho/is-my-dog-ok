@@ -1,0 +1,26 @@
+{
+  "label": "antifreeze",
+  "aliases": ["ethylene glycol", "coolant", "screenwash", "de-icer"],
+  "group": "poison",
+  "rule": {
+    "kind": "fixed",
+    "verdict": "now"
+  },
+  "why": "A small amount of antifreeze can kill a dog, and treatment only works early.",
+  "signs": "Seeming drunk, vomiting, drinking and peeing more, then weakness or seizures.",
+  "onset": "From 30 minutes to 12 hours. He may then seem better while his kidneys fail.",
+  "sources": [
+    {
+      "title": "Pet Poison Helpline, Antifreeze Is Toxic To Dogs",
+      "url": "https://www.petpoisonhelpline.com/poison/antifreeze/",
+      "quote": "small volumes of the antifreeze ethylene glycol can lead to death if treatment is delayed after exposure",
+      "checked": "2026-12-23"
+    },
+    {
+      "title": "Merck Veterinary Manual, Ethylene Glycol Toxicosis in Animals",
+      "url": "https://www.merckvetmanual.com/toxicology/ethylene-glycol-toxicosis/ethylene-glycol-toxicosis-in-animals",
+      "quote": "Brief recovery may occur approximately 12 hours after ingestion",
+      "checked": "2026-12-23"
+    }
+  ]
+}

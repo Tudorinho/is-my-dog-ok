@@ -1,0 +1,32 @@
+---
+import Article from "../layouts/Article.astro";
+import { allFoods, listName } from "../lib/foods";
+import { GROUPS } from "../lib/groups";
+import { path } from "../lib/path";
+
+const foods = await allFoods();
+const groups = Object.entries(GROUPS).map(([id, name]) => ({ name, foods: foods.filter((food) => food.group === id) }));
+---
+
+<Article title="The full list" description="Everything this site knows about, from chocolate to socks.">
+  <p class="max-w-[60ch]">
+    If something is not here, it does not mean that it is harmless. It means that we have not found a source we trust.
+    Call your vet and ask.
+  </p>
+  <div class="mt-10 grid gap-10 md:grid-cols-4">
+    {groups.map((group) => (
+      <section class="first:md:col-span-2">
+        <h2 class="mb-3 font-display text-3xl">{group.name}</h2>
+        <ul class="gap-8 sm:columns-(--columns)" style={`--columns: ${group.foods.length > 25 ? 2 : 1}`}>
+          {group.foods.map((food) => (
+            <li class="py-0.5">
+              <a class="underline underline-offset-4" href={path(`${food.id}/`)}>
+                {listName(food)}
+              </a>
+            </li>
+          ))}
+        </ul>
+      </section>
+    ))}
+  </div>
+</Article>

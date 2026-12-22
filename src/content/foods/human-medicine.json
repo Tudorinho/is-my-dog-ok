@@ -1,0 +1,37 @@
+{
+  "label": "a human medicine",
+  "aliases": [
+    "pills",
+    "tablets",
+    "blood pressure tablets",
+    "heart medicine",
+    "contraceptive pill",
+    "antihistamine",
+    "inhaler",
+    "painkillers",
+    "vitamins",
+    "someone’s pills"
+  ],
+  "group": "poison",
+  "rule": {
+    "kind": "fixed",
+    "verdict": "now"
+  },
+  "why": "Some human medicines are dangerous to dogs in small amounts. Have the packet in your hand when you call.",
+  "signs": "It depends on the medicine. Look for vomiting, weakness, agitation, trembling or trouble breathing.",
+  "onset": "It varies. Some act very quickly, and others after days.",
+  "sources": [
+    {
+      "title": "Animal PoisonLine, Human Medicines",
+      "url": "https://www.animalpoisonline.co.uk/blogs/2021/06/08/human-medicines/",
+      "quote": "even if your pet is showing no signs to find out whether a trip to the vet is required",
+      "checked": "2026-12-23"
+    },
+    {
+      "title": "ASPCA, Human OTC Medications Lead ASPCA's Annual List of Top Toxins for Pets",
+      "url": "https://www.aspca.org/about-us/press-releases/human-otc-medications-lead-aspcas-annual-list-top-toxins-pets",
+      "quote": "cold and flu medicines can cause life-threatening medical issues such as gastrointestinal ulcers and kidney failure in pets",
+      "checked": "2026-12-23"
+    }
+  ]
+}

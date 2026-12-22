@@ -1,0 +1,39 @@
+---
+import { NOTE } from "../app/Result";
+import Article from "../layouts/Article.astro";
+import { allFoods, listName } from "../lib/foods";
+import { path } from "../lib/path";
+
+const foods = await allFoods();
+---
+
+<Article title="Sources" description="The exact words behind every answer on this site.">
+  <div class="grid max-w-[70ch] gap-4">
+    <p>
+      Every answer comes from a veterinary manual, an animal poison line, a veterinary school or association, a public
+      agency, an animal charity that runs its own vets, or a peer-reviewed paper. Where sources disagree, the more
+      careful one wins.
+    </p>
+    <p>{NOTE}</p>
+  </div>
+  <dl class="mt-10 grid gap-8">
+    {foods.map((food) => (
+      <div class="border-t-2 border-ink/25 pt-4">
+        <dt class="font-display text-2xl">
+          <a class="underline underline-offset-4" href={path(`${food.id}/`)}>
+            {listName(food)}
+          </a>
+        </dt>
+        {food.sources.map((source) => (
+          <dd class="mt-2 max-w-[80ch]">
+            <q>{source.quote}</q>{" "}
+            <a class="underline underline-offset-4" href={source.url} target="_blank" rel="noreferrer">
+              {source.title}
+            </a>
+            , checked {source.checked}
+          </dd>
+        ))}
+      </div>
+    ))}
+  </dl>
+</Article>

@@ -1,0 +1,46 @@
+---
+import type { Verdict } from "../engine/types";
+import { path } from "../lib/path";
+import "../styles/global.css";
+
+interface Props {
+  title: string;
+  description: string;
+  verdict?: Verdict | undefined;
+  noindex?: boolean;
+}
+const { title, description, verdict, noindex } = Astro.props;
+const canonical = new URL(Astro.url.pathname, Astro.site);
+const image = new URL(path("share.png"), Astro.site);
+---
+
+<!doctype html>
+<html lang="en" data-verdict={verdict}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    {noindex ? <meta name="robots" content="noindex" /> : <link rel="canonical" href={canonical} />}
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:image" content={image} />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="theme-color" content="#1f5a47" />
+    <link rel="icon" href={path("icon.svg")} type="image/svg+xml" />
+  </head>
+  <body>
+    <header class="page-x flex flex-wrap items-center justify-between gap-x-5 gap-y-1 py-5">
+      <a href={path()} class="font-display text-xl">
+        Is My Dog OK?
+      </a>
+      <nav aria-label="Site" class="flex gap-5 text-base underline underline-offset-4">
+        <a href={path("foods/")}>Full list</a>
+        <a href={path("sources/")}>Sources</a>
+        <a href={path("about/")}>About</a>
+      </nav>
+    </header>
+    <slot />
+  </body>
+</html>

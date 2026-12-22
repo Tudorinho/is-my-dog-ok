@@ -1,0 +1,26 @@
+{
+  "label": "a sock",
+  "aliases": ["socks", "underwear", "pants", "tights", "a towel", "clothes", "fabric", "a glove", "a blanket"],
+  "group": "object",
+  "rule": {
+    "kind": "fixed",
+    "verdict": "now"
+  },
+  "why": "A swallowed sock can block his gut, and that often needs surgery.",
+  "signs": "Vomiting, no appetite, belly pain, tiredness, straining, or no stools.",
+  "onset": "Hours to days later. Some dogs show nothing until the gut is damaged.",
+  "sources": [
+    {
+      "title": "Cornell University College of Veterinary Medicine, Gastrointestinal foreign body obstruction in dogs",
+      "url": "https://www.vet.cornell.edu/departments-centers-and-institutes/riney-canine-health-center/canine-health-topics/gastrointestinal-foreign-body-obstruction-dogs",
+      "quote": "GI obstructions are emergencies often requiring surgical removal",
+      "checked": "2026-12-23"
+    },
+    {
+      "title": "Cornell University College of Veterinary Medicine, Gastrointestinal foreign body obstruction in dogs",
+      "url": "https://www.vet.cornell.edu/departments-centers-and-institutes/riney-canine-health-center/canine-health-topics/gastrointestinal-foreign-body-obstruction-dogs",
+      "quote": "Common foreign bodies include toys, socks or pieces of clothing, rocks, corn cobs and bones.",
+      "checked": "2026-12-23"
+    }
+  ]
+}

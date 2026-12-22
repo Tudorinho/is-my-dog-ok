@@ -1,0 +1,49 @@
+{
+  "name": "is-my-dog-ok",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Tells dog owners how urgent it is when a dog has eaten something it should not have",
+  "type": "module",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "lint": "eslint . && prettier --check --log-level warn .",
+    "format": "prettier --write --log-level warn .",
+    "typecheck": "astro check",
+    "test": "vitest run",
+    "e2e": "playwright test",
+    "serve": "node e2e/server.mjs",
+    "review": "tsx scripts/review-table.ts",
+    "quotes": "tsx scripts/check-quotes.ts"
+  },
+  "dependencies": {
+    "@astrojs/react": "^7.1.11",
+    "@fontsource-variable/instrument-sans": "^5.3.1",
+    "@fontsource/caprasimo": "^5.3.1",
+    "astro": "^7.5.3",
+    "gsap": "^3.15.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@astrojs/check": "^0.9.12",
+    "@axe-core/playwright": "^4.14.1",
+    "@eslint/js": "^10.0.1",
+    "@playwright/test": "^1.66.1",
+    "@tailwindcss/vite": "^4.3.5",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "eslint": "^10.17.0",
+    "eslint-plugin-astro": "^1.7.0",
+    "eslint-plugin-react-hooks": "^7.1.1",
+    "globals": "^17.15.1",
+    "prettier": "^3.10.3",
+    "prettier-plugin-astro": "^1.1.2",
+    "tailwindcss": "^4.3.5",
+    "tsx": "^4.23.16",
+    "typescript": "^6.0.3",
+    "typescript-eslint": "^8.77.0",
+    "vitest": "^4.1.12"
+  }
+}

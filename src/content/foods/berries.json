@@ -1,0 +1,20 @@
+{
+  "label": "strawberries or blueberries",
+  "aliases": ["strawberry", "blueberry", "berries"],
+  "group": "food",
+  "rule": {
+    "kind": "fixed",
+    "verdict": "watch"
+  },
+  "why": "The ASPCA lists both among the foods that dogs can have in small amounts.",
+  "signs": "Vomiting, diarrhoea, gagging or a swollen belly.",
+  "onset": null,
+  "sources": [
+    {
+      "title": "ASPCA, Sharing is Caring: Foods You Can Safely Share with Your Pet",
+      "url": "https://www.aspca.org/news/sharing-caring-foods-you-can-safely-share-your-pet",
+      "quote": "Apples, bananas, cucumbers, pineapple, cantaloupe, blueberries, strawberries and kiwi are all okay to give to your pet.",
+      "checked": "2026-12-23"
+    }
+  ]
+}

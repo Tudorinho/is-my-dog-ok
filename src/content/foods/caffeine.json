@@ -1,0 +1,36 @@
+{
+  "label": "coffee or something with caffeine",
+  "aliases": [
+    "coffee grounds",
+    "coffee beans",
+    "tea bags",
+    "energy drink",
+    "caffeine tablets",
+    "espresso",
+    "pre-workout",
+    "green tea",
+    "cola"
+  ],
+  "group": "food",
+  "rule": {
+    "kind": "fixed",
+    "verdict": "now"
+  },
+  "why": "Coffee grounds, tea bags and energy products can be serious. A lick or two of a drink is unlikely to poison him, but call to be sure.",
+  "signs": "Restlessness, vomiting, a racing heart, trembling or seizures.",
+  "onset": null,
+  "sources": [
+    {
+      "title": "Pet Poison Helpline, Caffeine Are Toxic To Pets",
+      "url": "https://www.petpoisonhelpline.com/poison/caffeine/",
+      "quote": "ingestion of unused coffee grounds or beans, tea bags, or supplements could cause serious toxicity in dogs or cats",
+      "checked": "2026-12-23"
+    },
+    {
+      "title": "Pet Poison Helpline, Caffeine Are Toxic To Pets",
+      "url": "https://www.petpoisonhelpline.com/poison/caffeine/",
+      "quote": "One or two licks of coffee, tea or soda is unlikely to cause poisoning in most pets.",
+      "checked": "2026-12-23"
+    }
+  ]
+}

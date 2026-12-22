@@ -1,0 +1,20 @@
+{
+  "label": "tamarind",
+  "aliases": ["tamarind paste"],
+  "group": "food",
+  "rule": {
+    "kind": "fixed",
+    "verdict": "now"
+  },
+  "why": "Tamarind is thought to harm a dog’s kidneys in the same way as grapes.",
+  "signs": "Vomiting, diarrhoea, no appetite, tiredness, or drinking and peeing more or less than usual.",
+  "onset": "Vomiting usually starts within 6 to 12 hours. Kidney failure can follow within 24 to 72 hours.",
+  "sources": [
+    {
+      "title": "Merck Veterinary Manual, Grape, Raisin, and Tamarind Toxicosis in Dogs",
+      "url": "https://www.merckvetmanual.com/toxicology/food-hazards/grape-raisin-and-tamarind-vitis-spp-tamarindus-spp-toxicosis-in-dogs",
+      "quote": "may contain enough tartaric acid to pose a risk for renal effects in dogs",
+      "checked": "2026-12-23"
+    }
+  ]
+}

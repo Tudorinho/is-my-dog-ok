@@ -1,0 +1,37 @@
+{
+  "label": "a cleaning product",
+  "aliases": [
+    "bleach",
+    "drain cleaner",
+    "oven cleaner",
+    "toilet cleaner",
+    "dishwasher tablet",
+    "disinfectant",
+    "detergent",
+    "laundry pod",
+    "washing capsule",
+    "fabric softener"
+  ],
+  "group": "poison",
+  "rule": {
+    "kind": "fixed",
+    "verdict": "now"
+  },
+  "why": "Strong cleaners burn the mouth and throat, and the burns can take hours to show.",
+  "signs": "Drooling, pawing at his mouth, vomiting, trouble swallowing or trouble breathing.",
+  "onset": "Burns can take up to 12 hours to show fully.",
+  "sources": [
+    {
+      "title": "Merck Veterinary Manual, Toxicoses From Corrosive Agents in Animals",
+      "url": "https://www.merckvetmanual.com/toxicology/toxicoses-from-household-hazards/toxicoses-from-corrosive-agents-in-animals",
+      "quote": "Burns from alkaline agents can take up to 12 hours after exposure to become fully apparent.",
+      "checked": "2026-12-23"
+    },
+    {
+      "title": "ASPCA, Poisonous Household Products",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/poisonous-household-products",
+      "quote": "In some cases, serious and life-threatening symptoms can occur.",
+      "checked": "2026-12-23"
+    }
+  ]
+}

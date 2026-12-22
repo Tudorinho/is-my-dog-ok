@@ -1,0 +1,26 @@
+{
+  "label": "ibuprofen",
+  "aliases": ["Advil", "Nurofen", "Motrin", "diclofenac", "Voltaren", "anti-inflammatory tablets"],
+  "group": "poison",
+  "rule": {
+    "kind": "fixed",
+    "verdict": "now"
+  },
+  "why": "Ibuprofen has a narrow margin in dogs. It can cause stomach ulcers and kidney failure.",
+  "signs": "Vomiting, blood in vomit or stools, black stools, belly pain, no appetite, wobbling or seizures.",
+  "onset": null,
+  "sources": [
+    {
+      "title": "Merck Veterinary Manual, Toxicoses From Human Analgesics in Animals",
+      "url": "https://www.merckvetmanual.com/toxicology/toxicoses-from-human-analgesics/toxicoses-from-human-analgesics-in-animals",
+      "quote": "Ibuprofen has a narrow margin of safety in dogs.",
+      "checked": "2026-12-23"
+    },
+    {
+      "title": "Animal PoisonLine, Human Medicines",
+      "url": "https://www.animalpoisonline.co.uk/blogs/2021/06/08/human-medicines/",
+      "quote": "ulceration of the gut as well as kidney failure after ingestion of a low dose in dogs",
+      "checked": "2026-12-23"
+    }
+  ]
+}

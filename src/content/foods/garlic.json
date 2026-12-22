@@ -1,0 +1,26 @@
+{
+  "label": "garlic",
+  "aliases": ["garlic bread", "garlic powder", "garlic butter"],
+  "group": "food",
+  "rule": {
+    "kind": "fixed",
+    "verdict": "now"
+  },
+  "why": "Garlic does the same damage to red blood cells as onion, and is several times stronger.",
+  "signs": "Pale gums, weakness, fast breathing, dark urine, vomiting or no appetite.",
+  "onset": "Often not for one to five days, so looking fine now tells you little.",
+  "sources": [
+    {
+      "title": "Merck Veterinary Manual, Garlic and Onion Toxicosis in Animals",
+      "url": "https://www.merckvetmanual.com/toxicology/food-hazards/garlic-and-onion-allium-spp-toxicosis-in-animals",
+      "quote": "more toxic than onion",
+      "checked": "2026-12-23"
+    },
+    {
+      "title": "Merck Veterinary Manual, Garlic and Onion Toxicosis in Animals",
+      "url": "https://www.merckvetmanual.com/toxicology/food-hazards/garlic-and-onion-allium-spp-toxicosis-in-animals",
+      "quote": "ingestion of 15–30 g/kg of raw onion has resulted in clinical signs",
+      "checked": "2026-12-23"
+    }
+  ]
+}

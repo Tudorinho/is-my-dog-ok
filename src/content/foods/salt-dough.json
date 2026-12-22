@@ -1,0 +1,26 @@
+{
+  "label": "salt dough or play dough",
+  "aliases": ["Play-Doh", "playdough", "play dough", "modelling clay", "Christmas ornament", "salt dough ornament"],
+  "group": "object",
+  "rule": {
+    "kind": "fixed",
+    "verdict": "now"
+  },
+  "why": "Homemade dough holds a lot of salt, and even a small amount can be dangerous.",
+  "signs": "Vomiting, drinking a lot, wobbling, trembling or seizures.",
+  "onset": null,
+  "sources": [
+    {
+      "title": "ASPCA, Crafting with Care: Pet Safety Tips for Holiday Arts and Crafts",
+      "url": "https://www.aspca.org/news/crafting-care-pet-safety-tips-holiday-arts-and-crafts",
+      "quote": "If your pet does eat salt dough, even a small amount could be dangerous",
+      "checked": "2026-12-23"
+    },
+    {
+      "title": "Pet Poison Helpline, Play Dough (Homemade)",
+      "url": "https://www.petpoisonhelpline.com/poison/homemade-play-dough/",
+      "quote": "In severe cases, tremors, seizures, coma, and even death are possible.",
+      "checked": "2026-12-23"
+    }
+  ]
+}

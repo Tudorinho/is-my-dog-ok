@@ -1,0 +1,45 @@
+{
+  "label": "salty snacks",
+  "aliases": ["crisps", "potato chips", "pretzels", "salted nuts", "crackers", "salami", "ham", "jerky"],
+  "group": "food",
+  "rule": {
+    "kind": "choice",
+    "options": [
+      {
+        "id": "few",
+        "label": "only a few",
+        "verdict": "today",
+        "why": "Salty snacks can upset his stomach. Give him water to drink, and ask your vet about his size."
+      },
+      {
+        "id": "lots",
+        "label": "and a lot of them",
+        "verdict": "now",
+        "why": "A lot of salt can cause seizures, above all in a small dog."
+      },
+      {
+        "id": "unknown",
+        "label": "but I don’t know how many",
+        "verdict": "now",
+        "why": "A lot of salt can cause seizures, so we have to assume the worse case."
+      }
+    ]
+  },
+  "why": "A lot of salt can poison a dog.",
+  "signs": "Thirst, vomiting, diarrhoea, wobbling, trembling or seizures.",
+  "onset": null,
+  "sources": [
+    {
+      "title": "Pet Poison Helpline, My Dog Ate Too Much Salt",
+      "url": "https://www.petpoisonhelpline.com/uncategorized/my-dog-ate-too-much-salt/",
+      "quote": "In extreme cases, salt poisoning can be fatal.",
+      "checked": "2026-12-23"
+    },
+    {
+      "title": "Pet Poison Helpline, My Dog Ate Too Much Salt",
+      "url": "https://www.petpoisonhelpline.com/uncategorized/my-dog-ate-too-much-salt/",
+      "quote": "Some familiar sources of salt may include chips, pretzels, and salted nuts.",
+      "checked": "2026-12-23"
+    }
+  ]
+}

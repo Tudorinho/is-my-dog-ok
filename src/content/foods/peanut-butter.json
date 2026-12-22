@@ -1,0 +1,45 @@
+{
+  "label": "peanut butter",
+  "aliases": ["peanut paste", "nut butter", "almond butter"],
+  "group": "food",
+  "rule": {
+    "kind": "choice",
+    "options": [
+      {
+        "id": "plain",
+        "label": "and it has no xylitol",
+        "verdict": "watch",
+        "why": "Plain peanut butter is a common treat in small amounts. A lot of it is fatty and can upset his stomach."
+      },
+      {
+        "id": "xylitol",
+        "label": "and it has xylitol or birch sugar",
+        "verdict": "now",
+        "why": "Xylitol can drop his blood sugar within half an hour."
+      },
+      {
+        "id": "unknown",
+        "label": "but I can’t check the label",
+        "verdict": "now",
+        "why": "Some peanut butters hold xylitol, which can kill a dog, so we have to assume the worse case."
+      }
+    ]
+  },
+  "why": "Read the label. A few brands hold xylitol, which is dangerous.",
+  "signs": "Weakness, wobbling, vomiting, trembling or seizures.",
+  "onset": "With xylitol, often within 30 minutes.",
+  "sources": [
+    {
+      "title": "ASPCA, Sharing is Caring: Foods You Can Safely Share with Your Pet",
+      "url": "https://www.aspca.org/news/sharing-caring-foods-you-can-safely-share-your-pet",
+      "quote": "There are a limited number of peanut butter products that contain xylitol",
+      "checked": "2026-12-23"
+    },
+    {
+      "title": "Merck Veterinary Manual, Xylitol Toxicosis in Dogs",
+      "url": "https://www.merckvetmanual.com/toxicology/food-hazards/xylitol-toxicosis-in-dogs",
+      "quote": "have been associated with hypoglycemia in dogs",
+      "checked": "2026-12-23"
+    }
+  ]
+}

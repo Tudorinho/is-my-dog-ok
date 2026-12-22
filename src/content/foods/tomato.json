@@ -1,0 +1,51 @@
+{
+  "label": "tomato",
+  "aliases": ["tomatoes", "cherry tomatoes", "green tomato", "tomato plant", "ketchup"],
+  "group": "food",
+  "rule": {
+    "kind": "choice",
+    "options": [
+      {
+        "id": "ripe",
+        "label": "a ripe one",
+        "verdict": "watch",
+        "why": "Ripe tomatoes are not known to poison dogs. Sauces are different: they often hold onion, garlic or salt."
+      },
+      {
+        "id": "green",
+        "label": "a green one, or the plant",
+        "verdict": "today",
+        "why": "Green tomatoes and the plant can make dogs ill, but most recover well."
+      },
+      {
+        "id": "unknown",
+        "label": "but I don’t know which part",
+        "verdict": "today",
+        "why": "The green parts can make dogs ill, so we have to assume the worse case."
+      }
+    ]
+  },
+  "why": "Ripe tomatoes are a small problem. The green parts can make him ill.",
+  "signs": "Vomiting, drooling, weakness, wobbling or trembling.",
+  "onset": null,
+  "sources": [
+    {
+      "title": "ASPCA, Pets and Produce: Top Tips on Vegetable Garden Safety",
+      "url": "https://www.aspca.org/news/pets-and-produce-top-tips-vegetable-garden-safety",
+      "quote": "which can cause vomiting, weakness and even heart issues",
+      "checked": "2026-12-23"
+    },
+    {
+      "title": "Pet Poison Helpline, Are Tomatoes Bad for Dogs?",
+      "url": "https://www.petpoisonhelpline.com/uncategorized/are-tomatoes-poisonous-to-dogs/",
+      "quote": "Most dogs recover fully.",
+      "checked": "2026-12-23"
+    },
+    {
+      "title": "ASPCA, Pets and Produce: Top Tips on Vegetable Garden Safety",
+      "url": "https://www.aspca.org/news/pets-and-produce-top-tips-vegetable-garden-safety",
+      "quote": "ripe tomatoes make for safe, non-toxic treats",
+      "checked": "2026-12-23"
+    }
+  ]
+}

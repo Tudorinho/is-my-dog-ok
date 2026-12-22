@@ -1,0 +1,45 @@
+{
+  "label": "rhubarb",
+  "aliases": ["rhubarb leaves", "rhubarb crumble"],
+  "group": "food",
+  "rule": {
+    "kind": "choice",
+    "options": [
+      {
+        "id": "stalk",
+        "label": "only the stalk",
+        "verdict": "today",
+        "why": "One source calls the stalks not toxic and another lists the whole plant as toxic, so ask your vet."
+      },
+      {
+        "id": "leaf",
+        "label": "and some of the leaves",
+        "verdict": "now",
+        "why": "Rhubarb leaves can lower the calcium in his blood and damage his kidneys."
+      },
+      {
+        "id": "unknown",
+        "label": "but I don’t know which part",
+        "verdict": "now",
+        "why": "The leaves can damage his kidneys, so we have to assume the worse case."
+      }
+    ]
+  },
+  "why": "The leaves are dangerous. Sources disagree about the stalks.",
+  "signs": "Drooling, vomiting, trembling, weakness, or drinking and peeing more.",
+  "onset": null,
+  "sources": [
+    {
+      "title": "Pet Poison Helpline, Rhubarb",
+      "url": "https://www.petpoisonhelpline.com/poison/rhubarb/",
+      "quote": "toxic compounds found in dangerous concentrations within Rhubarb greens or leaves",
+      "checked": "2026-12-23"
+    },
+    {
+      "title": "Pet Poison Helpline, Rhubarb",
+      "url": "https://www.petpoisonhelpline.com/poison/rhubarb/",
+      "quote": "contain very little soluble oxalate and are nontoxic",
+      "checked": "2026-12-23"
+    }
+  ]
+}

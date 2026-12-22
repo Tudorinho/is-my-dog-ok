@@ -1,0 +1,32 @@
+{
+  "label": "white chocolate",
+  "aliases": ["white chocolate chips"],
+  "group": "food",
+  "rule": {
+    "kind": "dose",
+    "mgPerGram": 0.04
+  },
+  "why": "White chocolate has almost none of the stimulants in darker chocolate.",
+  "signs": "Vomiting, diarrhoea, unusual thirst, restlessness, a racing heart, or seizures.",
+  "onset": "Usually within 6 to 12 hours. In severe cases it can last up to 72 hours.",
+  "sources": [
+    {
+      "title": "Merck Veterinary Manual, Chocolate Toxicosis in Animals",
+      "url": "https://www.merckvetmanual.com/toxicology/food-hazards/chocolate-toxicosis-in-animals",
+      "quote": "may occur in dogs ingesting 20 mg/kg",
+      "checked": "2026-12-23"
+    },
+    {
+      "title": "Merck Veterinary Manual, Chocolate Toxicosis in Animals",
+      "url": "https://www.merckvetmanual.com/toxicology/food-hazards/chocolate-toxicosis-in-animals",
+      "quote": "severe clinical signs and death may occur at much lower doses, and individual susceptibility to methylxanthines varies",
+      "checked": "2026-12-23"
+    },
+    {
+      "title": "Merck Veterinary Manual, Chocolate Toxicosis in Animals",
+      "url": "https://www.merckvetmanual.com/toxicology/food-hazards/chocolate-toxicosis-in-animals",
+      "quote": "Clinical signs of chocolate toxicosis usually occur within 6–12 hours after ingestion",
+      "checked": "2026-12-23"
+    }
+  ]
+}

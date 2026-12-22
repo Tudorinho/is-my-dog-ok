@@ -1,0 +1,26 @@
+{
+  "label": "grapes",
+  "aliases": ["grape", "red grapes", "grape juice"],
+  "group": "food",
+  "rule": {
+    "kind": "fixed",
+    "verdict": "now"
+  },
+  "why": "Even a few grapes may harm a dog’s kidneys, and no amount is known to be fine.",
+  "signs": "Vomiting, diarrhoea, no appetite, tiredness, or drinking and peeing more or less than usual.",
+  "onset": "Vomiting usually starts within 6 to 12 hours. Kidney failure can follow within 24 to 72 hours.",
+  "sources": [
+    {
+      "title": "Merck Veterinary Manual, Grape, Raisin, and Tamarind Toxicosis in Dogs",
+      "url": "https://www.merckvetmanual.com/toxicology/food-hazards/grape-raisin-and-tamarind-vitis-spp-tamarindus-spp-toxicosis-in-dogs",
+      "quote": "may contain enough tartaric acid to pose a risk for renal effects in dogs",
+      "checked": "2026-12-23"
+    },
+    {
+      "title": "Frontiers in Veterinary Science, Household Food Items Toxic to Dogs and Cats",
+      "url": "https://www.frontiersin.org/articles/10.3389/fvets.2016.00026/full",
+      "quote": "ingestion of any quantity of these fruits should be considered as a potential clinical problem",
+      "checked": "2026-12-23"
+    }
+  ]
+}

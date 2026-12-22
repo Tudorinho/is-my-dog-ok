@@ -1,0 +1,26 @@
+{
+  "label": "a magnet",
+  "aliases": ["magnets", "magnetic balls", "fridge magnet"],
+  "group": "object",
+  "rule": {
+    "kind": "fixed",
+    "verdict": "now"
+  },
+  "why": "Two magnets, or a magnet and metal, can pinch the gut and make holes in it.",
+  "signs": "Vomiting, no appetite, belly pain, tiredness, straining, or no stools.",
+  "onset": null,
+  "sources": [
+    {
+      "title": "The Animal Medical Center (New York teaching hospital), Magnets, Toys and Dangerous Objects",
+      "url": "https://www.amcny.org/blog/2010/11/15/magnets-toys-and-dangerous-objects/",
+      "quote": "cuts off the blood supply to the intestine and the results can be deadly.",
+      "checked": "2026-12-23"
+    },
+    {
+      "title": "The Animal Medical Center (New York teaching hospital), Magnets, Toys and Dangerous Objects",
+      "url": "https://www.amcny.org/blog/2010/11/15/magnets-toys-and-dangerous-objects/",
+      "quote": "But ingestion of more than one magnet, or a magnet and another metal object, can cause serious problems.",
+      "checked": "2026-12-23"
+    }
+  ]
+}

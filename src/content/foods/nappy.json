@@ -1,0 +1,26 @@
+{
+  "label": "a nappy or a pad",
+  "aliases": ["nappy", "diaper", "sanitary pad", "tampon", "incontinence pad", "puppy pad", "wet wipes"],
+  "group": "object",
+  "rule": {
+    "kind": "fixed",
+    "verdict": "now"
+  },
+  "why": "Nappies, pads and tampons swell and can block his gut.",
+  "signs": "Vomiting, no appetite, belly pain, tiredness, straining, or no stools.",
+  "onset": null,
+  "sources": [
+    {
+      "title": "ASPCA, Do You Know Which Baby Essentials Could Be Harmful to Your Pets?",
+      "url": "https://www.aspca.org/news/do-you-know-which-baby-essentials-could-be-harmful-your-pets",
+      "quote": "Be aware that diapers pose the risk for intestinal blockage if they are swallowed",
+      "checked": "2026-12-23"
+    },
+    {
+      "title": "Journal of Veterinary Medical Science 2018;80(4):629-633, Acute hemorrhagic diarrhea syndrome associated with used feminine hygiene products in a Golden Retriever",
+      "url": "https://www.jstage.jst.go.jp/article/jvms/80/4/80_17-0633/_article",
+      "quote": "An emergency laparotomy revealed the foreign body to be two used feminine hygiene products.",
+      "checked": "2026-12-23"
+    }
+  ]
+}

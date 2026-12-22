@@ -1,0 +1,37 @@
+{
+  "label": "plastic or packaging",
+  "aliases": [
+    "plastic bag",
+    "cling film",
+    "foil",
+    "wrapper",
+    "sweet wrapper",
+    "bottle cap",
+    "polystyrene",
+    "food packaging",
+    "cellophane",
+    "condom"
+  ],
+  "group": "object",
+  "rule": {
+    "kind": "fixed",
+    "verdict": "now"
+  },
+  "why": "Plastic and foil can block his gut.",
+  "signs": "Vomiting, no appetite, belly pain, tiredness, straining, or no stools.",
+  "onset": "Hours to days later. Some dogs show nothing until the gut is damaged.",
+  "sources": [
+    {
+      "title": "ASPCA, Poisonous Household Products",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/poisonous-household-products",
+      "quote": "Ensure that your pet did not eat any plastic or packaging, which can cause a foreign body obstruction in the stomach or intestines and can be a medical emergency.",
+      "checked": "2026-12-23"
+    },
+    {
+      "title": "Pet Poison Helpline, Halloween Pet Safety",
+      "url": "https://www.petpoisonhelpline.com/pet-owners/seasons/halloween/",
+      "quote": "Foil, cellophane wrappers and lollipop sticks can cause a life-threatening bowel obstruction that may require surgery to treat.",
+      "checked": "2026-12-23"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "label": "a “do not eat” sachet",
+  "aliases": ["silica gel", "desiccant", "silica packet", "moisture packet", "oxygen absorber", "freshness packet"],
+  "group": "object",
+  "rule": {
+    "kind": "choice",
+    "options": [
+      {
+        "id": "silica",
+        "label": "and it says silica gel",
+        "verdict": "watch",
+        "why": "Silica gel usually causes no more than an upset stomach. The packet itself could get stuck in a very small dog."
+      },
+      {
+        "id": "oxygen",
+        "label": "and it says oxygen absorber",
+        "verdict": "now",
+        "why": "Oxygen absorbers contain iron, and one packet can be enough to poison a dog."
+      },
+      {
+        "id": "unknown",
+        "label": "but I don’t know which kind",
+        "verdict": "now",
+        "why": "Some of these contain iron, which can be dangerous, so we have to assume the worse case."
+      }
+    ]
+  },
+  "why": "It depends on what is in the packet.",
+  "signs": "Vomiting, blood in vomit or stools, tiredness or no appetite.",
+  "onset": "Vomiting comes first. The effects of iron can take one to five days.",
+  "sources": [
+    {
+      "title": "ASPCA, 5 Items Pet Parents Shouldn’t Panic About",
+      "url": "https://www.aspca.org/news/5-items-pet-parents-shouldnt-panic-about",
+      "quote": "mild stomach upset is all that is typically seen.",
+      "checked": "2026-12-23"
+    },
+    {
+      "title": "Pet Poison Helpline, Are those packaging freshness packets really toxic to dogs?",
+      "url": "https://www.petpoisonhelpline.com/pet-safety-tips/packaging-freshness-packets-really-toxic-dogs/",
+      "quote": "Elemental iron can cause severe poisoning, even in the small amounts contained in one oxygen absorber packet.",
+      "checked": "2026-12-23"
+    }
+  ]
+}

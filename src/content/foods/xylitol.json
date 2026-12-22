@@ -1,0 +1,37 @@
+{
+  "label": "something with xylitol",
+  "aliases": [
+    "birch sugar",
+    "E967",
+    "sugar-free gum",
+    "chewing gum",
+    "sugar-free sweets",
+    "sugar-free peanut butter",
+    "mints",
+    "toothpaste",
+    "sweetener",
+    "gum"
+  ],
+  "group": "food",
+  "rule": {
+    "kind": "fixed",
+    "verdict": "now"
+  },
+  "why": "Xylitol can drop a dog’s blood sugar within half an hour, and larger amounts can damage his liver.",
+  "signs": "Weakness, wobbling, vomiting, trembling, seizures or collapse.",
+  "onset": "Often within 30 minutes, but up to 12 to 18 hours for some gums.",
+  "sources": [
+    {
+      "title": "Merck Veterinary Manual, Xylitol Toxicosis in Dogs",
+      "url": "https://www.merckvetmanual.com/toxicology/food-hazards/xylitol-toxicosis-in-dogs",
+      "quote": "have been associated with hypoglycemia in dogs",
+      "checked": "2026-12-23"
+    },
+    {
+      "title": "Merck Veterinary Manual, Xylitol Toxicosis in Dogs",
+      "url": "https://www.merckvetmanual.com/toxicology/food-hazards/xylitol-toxicosis-in-dogs",
+      "quote": "may develop severe hepatic insufficiency or failure",
+      "checked": "2026-12-23"
+    }
+  ]
+}

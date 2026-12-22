@@ -1,0 +1,26 @@
+{
+  "label": "a battery",
+  "aliases": ["batteries", "button battery", "AA battery", "AirPods", "hearing aid", "car key", "remote control"],
+  "group": "poison",
+  "rule": {
+    "kind": "fixed",
+    "verdict": "now"
+  },
+  "why": "A battery can burn a hole in his mouth, throat or stomach.",
+  "signs": "Drooling, pawing at his mouth, ulcers, vomiting, no appetite or belly pain.",
+  "onset": "Burns can take up to 12 hours to show.",
+  "sources": [
+    {
+      "title": "Pet Poison Helpline, Batteries Are Toxic To Pets",
+      "url": "https://www.petpoisonhelpline.com/poison/batteries/",
+      "quote": "Immediate veterinary attention is required.",
+      "checked": "2026-12-23"
+    },
+    {
+      "title": "Pet Poison Helpline, Batteries Are Toxic To Pets",
+      "url": "https://www.petpoisonhelpline.com/poison/batteries/",
+      "quote": "Ulcers in the mouth may not be seen for hours after battery puncture or ingestion.",
+      "checked": "2026-12-23"
+    }
+  ]
+}

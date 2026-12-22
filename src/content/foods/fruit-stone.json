@@ -1,0 +1,41 @@
+{
+  "label": "a fruit stone",
+  "aliases": [
+    "peach stone",
+    "peach pit",
+    "plum stone",
+    "mango stone",
+    "avocado stone",
+    "nectarine stone",
+    "apricot stone",
+    "fruit pit"
+  ],
+  "group": "object",
+  "rule": {
+    "kind": "fixed",
+    "verdict": "now"
+  },
+  "why": "A large stone can block his gut, and a crushed one can release cyanide.",
+  "signs": "Vomiting, no appetite, belly pain, tiredness, straining, or no stools. For a crushed stone: trouble breathing or bright red gums.",
+  "onset": "Cyanide acts within 15 to 20 minutes. A blockage can take days.",
+  "sources": [
+    {
+      "title": "FDA, Potentially Dangerous Items for Your Pet",
+      "url": "https://www.fda.gov/animal-veterinary/animal-health-literacy/potentially-dangerous-items-your-pet",
+      "quote": "A gastrointestinal obstruction is the bigger risk for dogs and cats that eat these fruit pits.",
+      "checked": "2026-12-23"
+    },
+    {
+      "title": "PDSA, Poisons and Hazards for your pets",
+      "url": "https://www.pdsa.org.uk/pet-help-and-advice/looking-after-your-pet/all-pets/poisons-and-hazards-for-your-pets",
+      "quote": "Other foods with stones or pits like peaches, and corn on the cob, similarly to avocados, can cause a blockage if the pit is swallowed.",
+      "checked": "2026-12-23"
+    },
+    {
+      "title": "Pet Poison Helpline, Can Dogs Have Apricots",
+      "url": "https://www.petpoisonhelpline.com/pet-tips/can-dogs-have-apricots/",
+      "quote": "If ingested in large amounts, cyanide can affect oxygen uptake by functional cells, resulting in cell death and fatality.",
+      "checked": "2026-12-23"
+    }
+  ]
+}

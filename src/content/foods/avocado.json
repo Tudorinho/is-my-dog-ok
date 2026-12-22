@@ -1,0 +1,45 @@
+{
+  "label": "avocado",
+  "aliases": ["guacamole", "avocado skin"],
+  "group": "food",
+  "rule": {
+    "kind": "choice",
+    "options": [
+      {
+        "id": "flesh",
+        "label": "only the soft part",
+        "verdict": "today",
+        "why": "Avocado can make dogs vomit, and it is fatty. Guacamole often holds onion or garlic, so search for those too."
+      },
+      {
+        "id": "stone",
+        "label": "and the stone too",
+        "verdict": "now",
+        "why": "The stone can block his gut, even if he seems fine at first."
+      },
+      {
+        "id": "unknown",
+        "label": "but I can’t find the stone",
+        "verdict": "now",
+        "why": "The stone can block his gut, so we have to assume that he swallowed it."
+      }
+    ]
+  },
+  "why": "The soft part can upset his stomach, and the stone can block his gut.",
+  "signs": "Vomiting, diarrhoea, no appetite, straining or a sore belly.",
+  "onset": null,
+  "sources": [
+    {
+      "title": "Pet Poison Helpline, Can Dogs Eat Avocado? Safety, Risks & What To Do",
+      "url": "https://www.petpoisonhelpline.com/blog/can-dogs-eat-avocado/",
+      "quote": "The pit can cause a life-threatening obstruction even if your dog seems fine at first.",
+      "checked": "2026-12-23"
+    },
+    {
+      "title": "Pet Poison Helpline, Can Dogs Eat Avocado? Safety, Risks & What To Do",
+      "url": "https://www.petpoisonhelpline.com/blog/can-dogs-eat-avocado/",
+      "quote": "Persin can also cause vomiting and diarrhea in dogs",
+      "checked": "2026-12-23"
+    }
+  ]
+}

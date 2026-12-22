@@ -1,0 +1,26 @@
+{
+  "label": "apple",
+  "aliases": ["apples", "apple core", "apple seeds"],
+  "group": "food",
+  "rule": {
+    "kind": "fixed",
+    "verdict": "watch"
+  },
+  "why": "The ASPCA lists it among the foods that dogs can have in small, plain pieces. A couple of seeds are unlikely to cause a problem, but a whole core can make him choke.",
+  "signs": "Vomiting, diarrhoea, gagging or a swollen belly.",
+  "onset": null,
+  "sources": [
+    {
+      "title": "ASPCA, Sharing is Caring: Foods You Can Safely Share with Your Pet",
+      "url": "https://www.aspca.org/news/sharing-caring-foods-you-can-safely-share-your-pet",
+      "quote": "Apples, bananas, cucumbers, pineapple, cantaloupe, blueberries, strawberries and kiwi are all okay to give to your pet.",
+      "checked": "2026-12-23"
+    },
+    {
+      "title": "ASPCA, Pet Parents: Beware of These Four Fall Toxins",
+      "url": "https://www.aspca.org/news/pet-parents-beware-these-four-fall-toxins",
+      "quote": "if your dog were to ingest a couple of apple seeds, its unlikely to cause a problem.",
+      "checked": "2026-12-23"
+    }
+  ]
+}

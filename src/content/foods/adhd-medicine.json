@@ -1,0 +1,26 @@
+{
+  "label": "ADHD medicine",
+  "aliases": ["Adderall", "Ritalin", "Concerta", "Vyvanse", "amphetamine"],
+  "group": "poison",
+  "rule": {
+    "kind": "fixed",
+    "verdict": "now"
+  },
+  "why": "ADHD medicines can push his heart rate and temperature to dangerous levels.",
+  "signs": "Restlessness, pacing, wide pupils, panting, a racing heart, trembling or seizures.",
+  "onset": null,
+  "sources": [
+    {
+      "title": "ASPCApro, Top 10 Deadliest Pet Poisons",
+      "url": "https://www.aspcapro.org/resource/top-10-deadliest-pet-poisons",
+      "quote": "Overdoses often result in life-threatening elevations in body temperature, blood pressure, and heart rate.",
+      "checked": "2026-12-23"
+    },
+    {
+      "title": "Merck Veterinary Manual, Toxicoses in Animals From Amphetamines and ADHD Drugs in Animals",
+      "url": "https://www.merckvetmanual.com/toxicology/toxicoses-from-human-recreational-drugs/toxicoses-in-animals-from-amphetamines-and-adhd-drugs-in-animals",
+      "quote": "vocalization, ataxia, seizures, and death",
+      "checked": "2026-12-23"
+    }
+  ]
+}

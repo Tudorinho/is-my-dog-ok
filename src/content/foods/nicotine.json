@@ -1,0 +1,36 @@
+{
+  "label": "something with nicotine",
+  "aliases": [
+    "cigarettes",
+    "cigarette butts",
+    "vape",
+    "e-cigarette",
+    "vape liquid",
+    "tobacco",
+    "snus",
+    "nicotine chewing gum",
+    "nicotine patch"
+  ],
+  "group": "poison",
+  "rule": {
+    "kind": "fixed",
+    "verdict": "now"
+  },
+  "why": "Nicotine acts within minutes, and the margin for dogs is narrow.",
+  "signs": "Drooling, vomiting, agitation, trembling, weakness or collapse.",
+  "onset": "From 15 to 90 minutes.",
+  "sources": [
+    {
+      "title": "Pet Poison Helpline, Nicotine Is Toxic To Dogs",
+      "url": "https://www.petpoisonhelpline.com/poison/nicotine/",
+      "quote": "Nicotine is a rapidly acting toxin with a narrow safety margin for pet animals.",
+      "checked": "2026-12-23"
+    },
+    {
+      "title": "Pet Poison Helpline, Toxicity of Electronic Cigarettes In Companion Animals",
+      "url": "https://www.petpoisonhelpline.com/uncategorized/toxicity-of-electronic-cigarettes-in-companion-animals/",
+      "quote": "Home care is not advised even with exposure to small doses.",
+      "checked": "2026-12-23"
+    }
+  ]
+}

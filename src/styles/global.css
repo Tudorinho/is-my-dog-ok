@@ -1,0 +1,72 @@
+@import "tailwindcss";
+@import "@fontsource/caprasimo/latin-400.css";
+@import "@fontsource-variable/instrument-sans/wght.css";
+
+@theme {
+  --font-display: Caprasimo, Georgia, serif;
+  --font-sans: "Instrument Sans Variable", system-ui, sans-serif;
+  --color-wall: #1f5a47;
+  --color-cream: #ffeed0;
+  --color-peach: #ffc27d;
+  --color-line: #cf8340;
+  --color-table: #f4b8b4;
+  --color-ink: #33170f;
+  --color-alarm: #b9201c;
+  --color-slot: var(--color-peach);
+  --color-action: var(--color-ink);
+}
+
+/* Red means "call now" and is used for nothing else. */
+html[data-verdict="now"] {
+  --color-wall: var(--color-alarm);
+  --color-table: var(--color-cream);
+  --color-slot: #fff;
+  --color-line: #fff;
+  --color-action: var(--color-alarm);
+}
+
+@layer base {
+  html {
+    background: var(--color-table);
+  }
+  body {
+    @apply flex min-h-dvh flex-col bg-wall font-sans text-lg font-medium text-cream antialiased;
+    transition: background-color 0.35s;
+  }
+  button,
+  select,
+  input {
+    font: inherit;
+    letter-spacing: inherit;
+    color: inherit;
+  }
+  button,
+  select {
+    cursor: pointer;
+  }
+  :focus-visible {
+    outline: 3px solid currentColor;
+    outline-offset: 3px;
+  }
+}
+
+@utility page-x {
+  padding-inline: clamp(18px, 4vw, 64px);
+}
+
+/* A blank in the sentence. */
+@utility slot {
+  @apply relative inline-block border-b-[0.07em] border-line px-[0.04em] leading-[1.12] text-slot;
+  &:focus-within,
+  &:focus-visible {
+    outline: 3px solid #fff;
+    outline-offset: 2px;
+    border-radius: 4px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none !important;
+  }
+}

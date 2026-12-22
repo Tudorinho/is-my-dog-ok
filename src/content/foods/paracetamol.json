@@ -1,0 +1,26 @@
+{
+  "label": "paracetamol",
+  "aliases": ["acetaminophen", "Tylenol", "Panadol", "Calpol", "cold and flu tablets"],
+  "group": "poison",
+  "rule": {
+    "kind": "fixed",
+    "verdict": "now"
+  },
+  "why": "Paracetamol can damage a dog’s blood and liver, and early treatment makes a large difference.",
+  "signs": "Trouble breathing, brown or pale gums, a swollen face or paws, tiredness, vomiting or yellow gums.",
+  "onset": "From a few hours to several days.",
+  "sources": [
+    {
+      "title": "Animal PoisonLine, Is it safe to give paracetamol, human painkillers or pain relief medicine to my pet?",
+      "url": "https://www.animalpoisonline.co.uk/blogs/2018/03/05/is-it-safe-to-give-paracetamol-human-painkillers-or-pain-relief-medicine-to-my-pet/",
+      "quote": "Left untreated, paracetamol overdose can kill cats and dog but if treated promptly most animals make a full recovery.",
+      "checked": "2026-12-23"
+    },
+    {
+      "title": "Animal PoisonLine, Is it safe to give paracetamol, human painkillers or pain relief medicine to my pet?",
+      "url": "https://www.animalpoisonline.co.uk/blogs/2018/03/05/is-it-safe-to-give-paracetamol-human-painkillers-or-pain-relief-medicine-to-my-pet/",
+      "quote": "In some cases the signs of poisoning may be delayed for several days",
+      "checked": "2026-12-23"
+    }
+  ]
+}

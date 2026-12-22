@@ -1,0 +1,26 @@
+{
+  "label": "cannabis",
+  "aliases": ["weed", "marijuana", "edibles", "hash", "THC", "a joint", "pot brownie"],
+  "group": "poison",
+  "rule": {
+    "kind": "fixed",
+    "verdict": "now"
+  },
+  "why": "Most dogs recover from cannabis with care, but strong products can cause collapse. Edibles may also hold chocolate or xylitol.",
+  "signs": "Wobbling, leaking urine, seeming dazed, drooling, a slow heartbeat or collapse.",
+  "onset": "From 30 minutes to several hours.",
+  "sources": [
+    {
+      "title": "Pet Poison Helpline, Marijuana Poses Health Dangers To Pets",
+      "url": "https://www.petpoisonhelpline.com/poison/marijuana/",
+      "quote": "There is no safe dose of psychoactive marijuana for companion animals.",
+      "checked": "2026-12-23"
+    },
+    {
+      "title": "Cornell University College of Veterinary Medicine, Cannabis (THC) intoxication in dogs",
+      "url": "https://www.vet.cornell.edu/departments-centers-and-institutes/riney-canine-health-center/canine-health-information/Cannabis-THC-intoxication-in-dogs",
+      "quote": "most dogs recover well within one to two days with appropriate care",
+      "checked": "2026-12-23"
+    }
+  ]
+}

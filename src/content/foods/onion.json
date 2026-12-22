@@ -1,0 +1,44 @@
+{
+  "label": "onion",
+  "aliases": [
+    "onions",
+    "red onion",
+    "onion powder",
+    "onion rings",
+    "spring onions",
+    "scallions",
+    "shallots",
+    "leeks",
+    "chives",
+    "gravy",
+    "stuffing"
+  ],
+  "group": "food",
+  "rule": {
+    "kind": "fixed",
+    "verdict": "now"
+  },
+  "why": "Onion damages a dog’s red blood cells, raw, cooked or dried. The signs come days later.",
+  "signs": "Pale gums, weakness, fast breathing, dark urine, vomiting or no appetite.",
+  "onset": "Often not for one to five days, so looking fine now tells you little.",
+  "sources": [
+    {
+      "title": "PDSA, Onion and garlic poisoning in dogs",
+      "url": "https://www.pdsa.org.uk/pet-help-and-advice/pet-health-hub/conditions/onion-and-garlic-poisoning-in-dogs",
+      "quote": "All parts of these plants are toxic to dogs, even when cooked or dried.",
+      "checked": "2026-12-23"
+    },
+    {
+      "title": "Merck Veterinary Manual, Garlic and Onion Toxicosis in Animals",
+      "url": "https://www.merckvetmanual.com/toxicology/food-hazards/garlic-and-onion-allium-spp-toxicosis-in-animals",
+      "quote": "ingestion of 15–30 g/kg of raw onion has resulted in clinical signs",
+      "checked": "2026-12-23"
+    },
+    {
+      "title": "Frontiers in Veterinary Science, Household Food Items Toxic to Dogs and Cats",
+      "url": "https://www.frontiersin.org/articles/10.3389/fvets.2016.00026/full",
+      "quote": "is enough to cause clinically important hematologic changes",
+      "checked": "2026-12-23"
+    }
+  ]
+}

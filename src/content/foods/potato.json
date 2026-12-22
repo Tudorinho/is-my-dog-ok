@@ -1,0 +1,45 @@
+{
+  "label": "potato",
+  "aliases": ["potatoes", "raw potato", "potato peel", "mashed potato", "green potato"],
+  "group": "food",
+  "rule": {
+    "kind": "choice",
+    "options": [
+      {
+        "id": "cooked",
+        "label": "cooked and plain",
+        "verdict": "watch",
+        "why": "Plain cooked potato is fine for dogs in small amounts, according to the ASPCA."
+      },
+      {
+        "id": "raw",
+        "label": "raw, green or sprouting",
+        "verdict": "today",
+        "why": "Raw and green potatoes hold solanine, which is toxic to dogs."
+      },
+      {
+        "id": "unknown",
+        "label": "but I don’t know which",
+        "verdict": "today",
+        "why": "Raw and green potatoes are toxic to dogs, so we have to assume the worse case."
+      }
+    ]
+  },
+  "why": "It depends on whether it was cooked.",
+  "signs": "Vomiting, diarrhoea, weakness or wobbling.",
+  "onset": null,
+  "sources": [
+    {
+      "title": "PDSA, Your dog's diet",
+      "url": "https://www.pdsa.org.uk/pet-help-and-advice/looking-after-your-pet/puppies-dogs/your-dogs-diet",
+      "quote": "raw potatoes contain a compound called ‘solanine’ that is toxic to dogs, so should never be given",
+      "checked": "2026-12-23"
+    },
+    {
+      "title": "ASPCA, Pets and Produce: Top Tips on Vegetable Garden Safety",
+      "url": "https://www.aspca.org/news/pets-and-produce-top-tips-vegetable-garden-safety",
+      "quote": "raw potatoes may be problematic for your pet, but cooked potatoes are fine in moderation",
+      "checked": "2026-12-23"
+    }
+  ]
+}

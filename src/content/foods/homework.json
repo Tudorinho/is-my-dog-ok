@@ -1,0 +1,62 @@
+{
+  "label": "my homework",
+  "aliases": [
+    "homework",
+    "paper",
+    "tissues",
+    "toilet paper",
+    "kitchen roll",
+    "napkins",
+    "cardboard",
+    "a book",
+    "wrapping paper",
+    "money"
+  ],
+  "group": "object",
+  "rule": {
+    "kind": "choice",
+    "options": [
+      {
+        "id": "page",
+        "label": "just a page",
+        "verdict": "watch",
+        "why": "Paper is not toxic, and a small amount may pass on its own. Your teacher still won’t believe you."
+      },
+      {
+        "id": "lots",
+        "label": "most of the notebook",
+        "verdict": "now",
+        "why": "A lot of paper can block his gut, and so can a cover or staples."
+      },
+      {
+        "id": "unknown",
+        "label": "but I don’t know how much",
+        "verdict": "now",
+        "why": "A lot of paper can block his gut, so we have to assume the worse case."
+      }
+    ]
+  },
+  "why": "Paper is not toxic, but a lot of it can block his gut.",
+  "signs": "Paper stuck to the roof of his mouth, drooling, vomiting, belly pain, straining or no appetite.",
+  "onset": "Paper can stick in his mouth within minutes. A blockage shows later.",
+  "sources": [
+    {
+      "title": "Pet Poison Helpline, My Dog Ate Toilet Paper: What To Do Now?",
+      "url": "https://www.petpoisonhelpline.com/pet-tips/my-dog-ate-toilet-paper-what-to-do-now/",
+      "quote": "Small amounts of toilet paper may pass through your dog with no complications.",
+      "checked": "2026-12-23"
+    },
+    {
+      "title": "Animal PoisonLine, Is it a problem if a dog eats paper?",
+      "url": "https://www.animalpoisonline.co.uk/blogs/2018/04/12/is-it-a-problem-if-a-dog-eats-paper/",
+      "quote": "This can happen in minutes and last several hours and may involve only a small quantity of paper.",
+      "checked": "2026-12-23"
+    },
+    {
+      "title": "Pet Poison Helpline, My Dog Ate Toilet Paper: What To Do Now?",
+      "url": "https://www.petpoisonhelpline.com/pet-tips/my-dog-ate-toilet-paper-what-to-do-now/",
+      "quote": "Large amounts of toilet paper can cause intestinal blockages in dogs.",
+      "checked": "2026-12-23"
+    }
+  ]
+}

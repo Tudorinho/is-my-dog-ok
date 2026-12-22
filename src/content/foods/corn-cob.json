@@ -1,0 +1,26 @@
+{
+  "label": "a corn cob",
+  "aliases": ["corn on the cob", "cob", "sweetcorn cob", "maize cob"],
+  "group": "object",
+  "rule": {
+    "kind": "fixed",
+    "verdict": "now"
+  },
+  "why": "A corn cob cannot be digested, and often gets stuck.",
+  "signs": "Vomiting, no appetite, belly pain, tiredness, straining, or no stools.",
+  "onset": "Hours to days later. Some dogs show nothing until the gut is damaged.",
+  "sources": [
+    {
+      "title": "British Veterinary Association, Doner leave kebab skewers within reach of your dog, vets caution",
+      "url": "https://www.bva.co.uk/news-and-blog/news-article/having-a-bank-holiday-barbecue-doner-leave-kebab-skewers-within-reach-of-your-dog-vets-caution/",
+      "quote": "a cob cannot be digested and can cause an obstruction which can have devastating effects on the digestive system, such as intestinal rupture.",
+      "checked": "2026-12-23"
+    },
+    {
+      "title": "PDSA, Gut blockage (foreign body) in dogs",
+      "url": "https://www.pdsa.org.uk/pet-help-and-advice/pet-health-hub/conditions/gut-blockages-in-dogs",
+      "quote": "Never wait to see if a problem develops - your dog could become very ill, or even die without treatment.",
+      "checked": "2026-12-23"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "label": "slug or snail bait",
+  "aliases": ["slug pellets", "snail pellets", "metaldehyde"],
+  "group": "poison",
+  "rule": {
+    "kind": "fixed",
+    "verdict": "now"
+  },
+  "why": "Slug bait can cause seizures and a dangerous temperature within hours.",
+  "signs": "Trembling, wobbling, drooling, vomiting, panting or seizures.",
+  "onset": "From 30 minutes to 6 hours.",
+  "sources": [
+    {
+      "title": "Merck Veterinary Manual, Metaldehyde Poisoning in Animals",
+      "url": "https://www.merckvetmanual.com/toxicology/metaldehyde-poisoning/metaldehyde-poisoning-in-animals",
+      "quote": "In dogs, neurological signs, which predominate, develop 30 minutes to 6 hours after ingestion.",
+      "checked": "2026-12-23"
+    },
+    {
+      "title": "Merck Veterinary Manual, Metaldehyde Poisoning in Animals",
+      "url": "https://www.merckvetmanual.com/toxicology/metaldehyde-poisoning/metaldehyde-poisoning-in-animals",
+      "quote": "Acute-onset clinical signs are potentially life-threatening but respond favorably to prompt supportive treatment.",
+      "checked": "2026-12-23"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "label": "a cooked bone",
+  "aliases": ["cooked bones", "chicken bone", "chicken bones", "rib bone", "T-bone", "turkey carcass", "fish bones"],
+  "group": "object",
+  "rule": {
+    "kind": "fixed",
+    "verdict": "now"
+  },
+  "why": "Cooked bones can splinter and pierce his throat, stomach or gut.",
+  "signs": "Gagging, drooling, trouble breathing, vomiting, belly pain or blood in his stools.",
+  "onset": "Hours to days later.",
+  "sources": [
+    {
+      "title": "PDSA, Avoid emergency vet visits this Easter",
+      "url": "https://www.pdsa.org.uk/press-office/real-life-stories/avoid-emergency-vet-visits-this-easter",
+      "quote": "Cooked bones pose the most danger, as they can splinter and pierce a dog’s organs.",
+      "checked": "2026-12-23"
+    },
+    {
+      "title": "FDA, Keep Your Dogs and Cats Safe From Holiday Hazards",
+      "url": "https://www.fda.gov/consumers/consumer-updates/keep-your-dogs-and-cats-safe-holiday-hazards",
+      "quote": "Sharp pieces of bones can also injure your dog’s mouth, esophagus, and stomach, and can cause severe internal injuries.",
+      "checked": "2026-12-23"
+    }
+  ]
+}

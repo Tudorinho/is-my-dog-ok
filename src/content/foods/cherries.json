@@ -1,0 +1,45 @@
+{
+  "label": "cherries",
+  "aliases": ["cherry", "cherry stones", "cherry pits"],
+  "group": "food",
+  "rule": {
+    "kind": "choice",
+    "options": [
+      {
+        "id": "few",
+        "label": "one or two of them",
+        "verdict": "watch",
+        "why": "One or two cherries are unlikely to poison a healthy dog. In a very small dog, a stone can still get stuck."
+      },
+      {
+        "id": "many",
+        "label": "quite a lot of them",
+        "verdict": "now",
+        "why": "Many cherry stones can block his gut or release cyanide, even if he looks fine."
+      },
+      {
+        "id": "unknown",
+        "label": "but I don’t know how many",
+        "verdict": "now",
+        "why": "Many cherry stones can be dangerous, so we have to assume the worse case."
+      }
+    ]
+  },
+  "why": "It depends on how many, because of the stones.",
+  "signs": "Trouble breathing, wide pupils, red gums, vomiting, no appetite or no stools.",
+  "onset": null,
+  "sources": [
+    {
+      "title": "Pet Poison Helpline, My Dog Ate a Cherry Pit",
+      "url": "https://www.petpoisonhelpline.com/pet-tips/my-dog-ate-a-cherry-pit-what-do-i-do/",
+      "quote": "If your dog is healthy and eats one or two cherries, you do not need to panic.",
+      "checked": "2026-12-23"
+    },
+    {
+      "title": "Pet Poison Helpline, My Dog Ate a Cherry Pit",
+      "url": "https://www.petpoisonhelpline.com/pet-tips/my-dog-ate-a-cherry-pit-what-do-i-do/",
+      "quote": "Dogs that have consumed a large number of whole cherries need medical attention as soon as possible, even if your dog is not displaying any symptoms.",
+      "checked": "2026-12-23"
+    }
+  ]
+}

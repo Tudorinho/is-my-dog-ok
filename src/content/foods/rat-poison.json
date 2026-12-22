@@ -1,0 +1,26 @@
+{
+  "label": "rat or mouse poison",
+  "aliases": ["rodenticide", "rat bait", "mouse bait", "warfarin", "bromethalin", "a poisoned mouse"],
+  "group": "poison",
+  "rule": {
+    "kind": "fixed",
+    "verdict": "now"
+  },
+  "why": "Rat poisons work in different ways, and you cannot tell which one it is from its colour. Keep the packet.",
+  "signs": "Bleeding, bruises, coughing, weakness, wobbling, trembling or seizures.",
+  "onset": "Often not for three to seven days, when it is much harder to treat.",
+  "sources": [
+    {
+      "title": "Pet Poison Helpline, Mouse Poisons Toxic To Pets",
+      "url": "https://www.petpoisonhelpline.com/poison/mouse-and-rat-poison/",
+      "quote": "the active ingredient cannot be confidently identified based on the color or shape of the product alone",
+      "checked": "2026-12-23"
+    },
+    {
+      "title": "Merck Veterinary Manual, Anticoagulant Rodenticide Poisoning in Animals",
+      "url": "https://www.merckvetmanual.com/toxicology/rodenticide-poisoning/anticoagulant-rodenticide-poisoning-in-animals",
+      "quote": "clinical evidence of bleeding typically noted 3–7 days after ingestion of a toxic dose",
+      "checked": "2026-12-23"
+    }
+  ]
+}

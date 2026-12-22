@@ -1,0 +1,45 @@
+{
+  "label": "cinnamon",
+  "aliases": ["cinnamon roll", "cinnamon stick", "cinnamon oil"],
+  "group": "food",
+  "rule": {
+    "kind": "choice",
+    "options": [
+      {
+        "id": "trace",
+        "label": "a little, in something baked",
+        "verdict": "watch",
+        "why": "It takes more than about a teaspoon of cinnamon powder to cause problems in most dogs."
+      },
+      {
+        "id": "lots",
+        "label": "a spoonful, or the oil",
+        "verdict": "now",
+        "why": "A lot of cinnamon can lower his blood sugar, and breathing it in can hurt his lungs."
+      },
+      {
+        "id": "unknown",
+        "label": "but I don’t know how much",
+        "verdict": "now",
+        "why": "A lot of cinnamon can make him very ill, so we have to assume the worse case."
+      }
+    ]
+  },
+  "why": "It depends on how much, and on whether he breathed it in.",
+  "signs": "Coughing, choking, trouble breathing, vomiting, weakness or a racing heart.",
+  "onset": null,
+  "sources": [
+    {
+      "title": "Pet Poison Helpline, Nutmeg and Cinnamon Toxicity",
+      "url": "https://www.petpoisonhelpline.com/pet-safety-tips/nutmeg-cinnamon-toxicity/",
+      "quote": "It takes a larger amount of ingested cinnamon powder to cause problems in our pets (greater than 1 teaspoon of powder for most pets)",
+      "checked": "2026-12-23"
+    },
+    {
+      "title": "Pet Poison Helpline, Nutmeg and Cinnamon Toxicity",
+      "url": "https://www.petpoisonhelpline.com/pet-safety-tips/nutmeg-cinnamon-toxicity/",
+      "quote": "can lead to low blood sugar, liver disease, vomiting, diarrhea and changes in heart rate",
+      "checked": "2026-12-23"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "label": "raw bread dough",
+  "aliases": ["dough", "yeast dough", "pizza dough", "sourdough starter", "bread dough"],
+  "group": "food",
+  "rule": {
+    "kind": "fixed",
+    "verdict": "now"
+  },
+  "why": "Raw dough swells in his stomach, and the yeast turns it into alcohol.",
+  "signs": "A swollen belly, trying to vomit with nothing coming up, wobbling, or seeming drunk or very sleepy.",
+  "onset": null,
+  "sources": [
+    {
+      "title": "Merck Veterinary Manual, Bread Dough Toxicosis in Animals",
+      "url": "https://www.merckvetmanual.com/toxicology/food-hazards/bread-dough-toxicosis-in-animals",
+      "quote": "ethanol",
+      "checked": "2026-12-23"
+    }
+  ]
+}

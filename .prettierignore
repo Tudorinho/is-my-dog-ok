@@ -1,0 +1,6 @@
+dist
+.astro
+package-lock.json
+test-results
+playwright-report
+review-table.md

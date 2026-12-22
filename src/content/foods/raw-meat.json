@@ -1,0 +1,20 @@
+{
+  "label": "raw meat or raw egg",
+  "aliases": ["raw chicken", "raw egg", "raw eggs", "raw fish", "mince", "raw steak"],
+  "group": "food",
+  "rule": {
+    "kind": "fixed",
+    "verdict": "today"
+  },
+  "why": "Raw meat and eggs can carry Salmonella and E. coli. If there was a bone in it, search for raw bone instead.",
+  "signs": "Vomiting, diarrhoea, blood in his stools, a high temperature or tiredness.",
+  "onset": null,
+  "sources": [
+    {
+      "title": "ASPCA, People Foods to Avoid Feeding Your Pets",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/people-foods-avoid-feeding-your-pets",
+      "quote": "Raw meat and raw eggs can contain bacteria such as Salmonella and E. coli that can be harmful to pets and humans alike.",
+      "checked": "2026-12-23"
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "label": "greasy food",
+  "aliases": [
+    "bacon",
+    "sausage",
+    "sausages",
+    "fried chicken",
+    "pizza",
+    "burger",
+    "hot dog",
+    "butter",
+    "lard",
+    "cooking oil",
+    "roast skin",
+    "kebab",
+    "fries",
+    "chips from the chip shop",
+    "leftovers",
+    "turkey skin"
+  ],
+  "group": "food",
+  "rule": {
+    "kind": "choice",
+    "options": [
+      {
+        "id": "bite",
+        "label": "only a bite or two",
+        "verdict": "today",
+        "why": "Fatty food can upset his stomach and inflame his pancreas, and some dogs are more prone to it than others."
+      },
+      {
+        "id": "lots",
+        "label": "and a lot of it",
+        "verdict": "now",
+        "why": "A lot of fat can inflame his pancreas, which can be life-threatening."
+      },
+      {
+        "id": "unknown",
+        "label": "but I don’t know how much",
+        "verdict": "now",
+        "why": "A lot of fat can inflame his pancreas, so we have to assume the worse case."
+      }
+    ]
+  },
+  "why": "Fatty food can inflame a dog’s pancreas.",
+  "signs": "Vomiting, belly pain, a hunched back, diarrhoea, no appetite or tiredness.",
+  "onset": "Often one to four days after the meal.",
+  "sources": [
+    {
+      "title": "Pet Poison Helpline, Table Food Dogs Should Not Eat",
+      "url": "https://www.petpoisonhelpline.com/pet-safety-tips/is-table-food-poisonous-for-dogs/",
+      "quote": "it can result in a gastroenteritis (such as a mild vomiting or diarrhea) to a severe, fatal pancreatitis",
+      "checked": "2026-12-23"
+    },
+    {
+      "title": "FDA, Keep Your Dogs and Cats Safe From Holiday Hazards",
+      "url": "https://www.fda.gov/consumers/consumer-updates/keep-your-dogs-and-cats-safe-holiday-hazards",
+      "quote": "they can also cause a potentially life-threatening and painful disease called pancreatitis",
+      "checked": "2026-12-23"
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "label": "orange or lemon",
+  "aliases": [
+    "orange",
+    "lemon",
+    "lime",
+    "mandarin",
+    "tangerine",
+    "clementine",
+    "grapefruit",
+    "orange peel",
+    "lemon peel"
+  ],
+  "group": "food",
+  "rule": {
+    "kind": "choice",
+    "options": [
+      {
+        "id": "flesh",
+        "label": "a little, without the peel",
+        "verdict": "watch",
+        "why": "A little of the fruit is unlikely to do more than upset his stomach."
+      },
+      {
+        "id": "peel",
+        "label": "and the peel, or a lot of it",
+        "verdict": "today",
+        "why": "The peel holds oils that can make him ill."
+      },
+      {
+        "id": "unknown",
+        "label": "but I don’t know how much",
+        "verdict": "today",
+        "why": "The peel holds oils that can make him ill, so we have to assume the worse case."
+      }
+    ]
+  },
+  "why": "The fruit is a small problem. The peel is a larger one.",
+  "signs": "Vomiting, diarrhoea, drooling or tiredness.",
+  "onset": null,
+  "sources": [
+    {
+      "title": "ASPCA, People Foods to Avoid Feeding Your Pets",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/people-foods-avoid-feeding-your-pets",
+      "quote": "Small ingestions, such as eating the fruit, are not likely to present problems beyond minor stomach upset.",
+      "checked": "2026-12-23"
+    },
+    {
+      "title": "ASPCA, Toxic and Non-toxic Plants: Orange",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/orange",
+      "quote": "Fruit is edible, skins and plant material can cause problems.",
+      "checked": "2026-12-23"
+    }
+  ]
+}

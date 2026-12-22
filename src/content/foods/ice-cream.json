@@ -1,0 +1,45 @@
+{
+  "label": "ice cream",
+  "aliases": ["vanilla ice cream", "gelato", "ice lolly", "frozen yoghurt", "milk", "cream", "yoghurt", "custard"],
+  "group": "food",
+  "rule": {
+    "kind": "choice",
+    "options": [
+      {
+        "id": "plain",
+        "label": "a plain one",
+        "verdict": "today",
+        "why": "Milk, cream and sugar can give dogs diarrhoea."
+      },
+      {
+        "id": "sugar-free",
+        "label": "a sugar-free one",
+        "verdict": "now",
+        "why": "Sugar-free ice cream can hold xylitol, which is dangerous for dogs."
+      },
+      {
+        "id": "unknown",
+        "label": "but I don’t know what is in it",
+        "verdict": "now",
+        "why": "It may hold xylitol, chocolate or raisins, so we have to assume the worse case."
+      }
+    ]
+  },
+  "why": "It depends on what is in it. For chocolate or raisins, search for those instead.",
+  "signs": "Diarrhoea, vomiting or a swollen belly. With xylitol: weakness, wobbling or seizures.",
+  "onset": null,
+  "sources": [
+    {
+      "title": "ASPCA, People Foods to Avoid Feeding Your Pets",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/people-foods-avoid-feeding-your-pets",
+      "quote": "milk and other dairy-based products can cause diarrhea or other digestive upset",
+      "checked": "2026-12-23"
+    },
+    {
+      "title": "FDA, Paws Off Xylitol; It's Dangerous for Dogs",
+      "url": "https://www.fda.gov/consumers/consumer-updates/paws-xylitol-its-dangerous-dogs",
+      "quote": "The most recent report was related to \"skinny\" (sugar-free) ice cream.",
+      "checked": "2026-12-23"
+    }
+  ]
+}

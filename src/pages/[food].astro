@@ -1,0 +1,25 @@
+---
+import type { GetStaticPaths } from "astro";
+import { App } from "../app/App";
+import type { FoodEntry } from "../content/schema";
+import Page from "../layouts/Page.astro";
+import { allFoods } from "../lib/foods";
+import { path } from "../lib/path";
+import { pageTitle } from "../lib/titles";
+
+export const getStaticPaths = (async () => {
+  const foods = await allFoods();
+  return foods.map((food) => ({ params: { food: food.id }, props: { food, foods } }));
+}) satisfies GetStaticPaths;
+
+interface Props {
+  food: FoodEntry;
+  foods: FoodEntry[];
+}
+const { food, foods } = Astro.props;
+const verdict = food.rule.kind === "fixed" ? food.rule.verdict : undefined;
+---
+
+<Page title={pageTitle(food)} description={food.why} verdict={verdict}>
+  <App client:load foods={foods} initialFood={food} home={path()} />
+</Page>

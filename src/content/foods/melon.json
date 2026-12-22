@@ -1,0 +1,20 @@
+{
+  "label": "melon",
+  "aliases": ["watermelon", "cantaloupe", "melon rind"],
+  "group": "food",
+  "rule": {
+    "kind": "fixed",
+    "verdict": "watch"
+  },
+  "why": "Vets at Tufts University list melon among the fruits that dogs can have. The rind is hard to digest.",
+  "signs": "Vomiting, diarrhoea, gagging or a swollen belly.",
+  "onset": null,
+  "sources": [
+    {
+      "title": "Tufts Cummings School of Veterinary Medicine (Petfoodology), The Most Popular Holiday Foods... That Your Pet Should Avoid!",
+      "url": "https://sites.tufts.edu/petfoodology/2023/12/08/the-most-popular-holiday-foodsthat-your-pet-should-avoid/",
+      "quote": "Examples include apples, pumpkin, banana, strawberries, blueberries, melon, carrots, corn, and green beans.",
+      "checked": "2026-12-23"
+    }
+  ]
+}

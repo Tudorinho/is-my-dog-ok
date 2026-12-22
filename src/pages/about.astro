@@ -1,0 +1,50 @@
+---
+import { NOTE } from "../app/Result";
+import Article from "../layouts/Article.astro";
+import { path } from "../lib/path";
+---
+
+<Article title="About" description="How this site decides, and what it cannot do.">
+  <div class="grid max-w-[68ch] gap-10 [&_h2]:mb-2 [&_h2]:font-display [&_h2]:text-3xl [&_p+p]:mt-3">
+    <section>
+      <h2>No vet has checked this</h2>
+      <p>{NOTE}</p>
+    </section>
+    <section>
+      <h2>How it decides</h2>
+      <p>
+        There are three answers: call now, call your vet today, and watch him. None of them means that what he ate is
+        harmless. Most answers are the same for any amount, because the sources give no amount that is known to be fine.
+      </p>
+      <p>
+        Chocolate is worked out from how much he ate and what he weighs. The dangerous part is two stimulants,
+        theobromine and caffeine. The Merck Veterinary Manual reports mild signs from 20 mg for each kilo of dog, so
+        this site says to call now from 20, and to call your vet from 10.
+      </p>
+      <p>
+        When something is unclear, the answer assumes the worse case. The breed changes the drawing, never the answer.
+      </p>
+    </section>
+    <section>
+      <h2>What you type</h2>
+      <p>It stays on your device. There are no accounts, no cookies and no tracking.</p>
+    </section>
+    <section>
+      <h2>Who made it</h2>
+      <p>
+        <a class="underline underline-offset-4" href="https://tudorinho.github.io/dan-mihai-tudor/">
+          Dan-Mihai Tudor
+        </a>
+        , a developer, not a vet. The code is on
+        <a class="underline underline-offset-4" href="https://github.com/Tudorinho/is-my-dog-ok">
+          GitHub
+        </a>
+        , and every answer has its{" "}
+        <a class="underline underline-offset-4" href={path("sources/")}>
+          source
+        </a>
+        .
+      </p>
+    </section>
+  </div>
+</Article>

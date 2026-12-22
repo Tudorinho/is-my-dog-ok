@@ -1,0 +1,38 @@
+{
+  "label": "something made of metal",
+  "aliases": [
+    "coin",
+    "coins",
+    "a penny",
+    "staples",
+    "a screw",
+    "a nail",
+    "a needle",
+    "a ring",
+    "jewellery",
+    "paper clip",
+    "key"
+  ],
+  "group": "object",
+  "rule": {
+    "kind": "fixed",
+    "verdict": "now"
+  },
+  "why": "Sharp metal can tear his gut, and zinc in coins and screws can poison him.",
+  "signs": "Vomiting, pale or yellow gums, weakness, dark urine or no appetite.",
+  "onset": "From minutes to several days.",
+  "sources": [
+    {
+      "title": "Pet Poison Helpline, Zinc",
+      "url": "https://www.petpoisonhelpline.com/poison/zinc/",
+      "quote": "If you suspect your dog, cat, or bird ingested a metal piece or coin, an x-ray should be done immediately.",
+      "checked": "2026-12-23"
+    },
+    {
+      "title": "Pet Poison Helpline, My Dog Ate Metal What Should I Do",
+      "url": "https://www.petpoisonhelpline.com/uncategorized/my-dog-ate-metal-what-should-i-do/",
+      "quote": "A large or sharp metal piece can cause an obstruction and damage to the intestinal tract potentially, requiring surgery for removal.",
+      "checked": "2026-12-23"
+    }
+  ]
+}

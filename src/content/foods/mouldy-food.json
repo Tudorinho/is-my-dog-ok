@@ -1,0 +1,38 @@
+{
+  "label": "mouldy food",
+  "aliases": [
+    "compost",
+    "mold",
+    "mould",
+    "rotten food",
+    "bin",
+    "trash",
+    "garbage",
+    "mouldy bread",
+    "mouldy nuts",
+    "fallen apples",
+    "food waste"
+  ],
+  "group": "food",
+  "rule": {
+    "kind": "fixed",
+    "verdict": "now"
+  },
+  "why": "Mould can cause trembling and seizures within an hour, even when you can hardly see it.",
+  "signs": "Vomiting, panting, trembling, wobbling, a high temperature or seizures.",
+  "onset": "From 30 minutes to several hours.",
+  "sources": [
+    {
+      "title": "Animal PoisonLine, Mouldy food and compost - dangers to dogs and cats!",
+      "url": "https://www.animalpoisonline.co.uk/blogs/2018/03/27/mouldy-food-and-compost-dangers-to-dogs-and-cats/",
+      "quote": "even if the food is visibly only very slightly mouldy, it could still make your pet unwell",
+      "checked": "2026-12-23"
+    },
+    {
+      "title": "Pet Poison Helpline, Is Compost Poisonous to Pets?",
+      "url": "https://www.petpoisonhelpline.com/uncategorized/is-compost-poisonous-to-pets/",
+      "quote": "Even small amounts ingested can result in clinical signs within 30 minutes to several hours.",
+      "checked": "2026-12-23"
+    }
+  ]
+}

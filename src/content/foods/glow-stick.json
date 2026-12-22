@@ -1,0 +1,45 @@
+{
+  "label": "a glow stick",
+  "aliases": ["glow sticks", "glow necklace", "glow bracelet"],
+  "group": "object",
+  "rule": {
+    "kind": "choice",
+    "options": [
+      {
+        "id": "liquid",
+        "label": "only the liquid",
+        "verdict": "today",
+        "why": "The liquid tastes very bitter and can make him drool and vomit."
+      },
+      {
+        "id": "plastic",
+        "label": "and some of the plastic",
+        "verdict": "now",
+        "why": "Swallowed plastic can block his gut."
+      },
+      {
+        "id": "unknown",
+        "label": "but I don’t know how much",
+        "verdict": "now",
+        "why": "He may have swallowed plastic, which can block his gut."
+      }
+    ]
+  },
+  "why": "The liquid makes dogs drool and vomit, and the plastic can block the gut.",
+  "signs": "Frothy drool, retching, vomiting, red eyes, or later no appetite and belly pain.",
+  "onset": "The drooling starts quickly.",
+  "sources": [
+    {
+      "title": "Pet Poison Helpline, Glow Jewelry",
+      "url": "https://www.petpoisonhelpline.com/poison/glow-jewelry/",
+      "quote": "causes rapid onset nausea with frothy drooling, retching, and vomiting.",
+      "checked": "2026-12-23"
+    },
+    {
+      "title": "Pet Poison Helpline, Glow Jewelry",
+      "url": "https://www.petpoisonhelpline.com/poison/glow-jewelry/",
+      "quote": "Ingestion of the plastic casing of the stick or jewelry can lead to an intestinal blockage.",
+      "checked": "2026-12-23"
+    }
+  ]
+}

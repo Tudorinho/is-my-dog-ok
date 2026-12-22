@@ -1,0 +1,45 @@
+{
+  "label": "nutmeg",
+  "aliases": ["nutmeg powder", "pumpkin spice"],
+  "group": "food",
+  "rule": {
+    "kind": "choice",
+    "options": [
+      {
+        "id": "trace",
+        "label": "a little, in something baked",
+        "verdict": "watch",
+        "why": "The small amount used in a recipe is very unlikely to do more than upset his stomach."
+      },
+      {
+        "id": "lots",
+        "label": "straight from the jar",
+        "verdict": "now",
+        "why": "A lot of nutmeg can cause a racing heart, confusion and seizures."
+      },
+      {
+        "id": "unknown",
+        "label": "but I don’t know how much",
+        "verdict": "now",
+        "why": "A lot of nutmeg can cause seizures, so we have to assume the worse case."
+      }
+    ]
+  },
+  "why": "It depends on how much.",
+  "signs": "Confusion, a racing heart, a dry mouth, belly pain or seizures.",
+  "onset": null,
+  "sources": [
+    {
+      "title": "Pet Poison Helpline, Nutmeg and Cinnamon Toxicity",
+      "url": "https://www.petpoisonhelpline.com/pet-safety-tips/nutmeg-cinnamon-toxicity/",
+      "quote": "The small amount of nutmeg used in recipes is very unlikely to cause serious toxicity, though mild stomach upset could occur",
+      "checked": "2026-12-23"
+    },
+    {
+      "title": "Pet Poison Helpline, Nutmeg and Cinnamon Toxicity",
+      "url": "https://www.petpoisonhelpline.com/pet-safety-tips/nutmeg-cinnamon-toxicity/",
+      "quote": "myristicin toxicity can cause symptoms including hallucinations, disorientation, increased heart rate, high blood pressure, dry mouth, abdominal pain, and possibly seizures",
+      "checked": "2026-12-23"
+    }
+  ]
+}

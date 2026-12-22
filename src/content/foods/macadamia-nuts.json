@@ -1,0 +1,20 @@
+{
+  "label": "macadamia nuts",
+  "aliases": ["macadamia", "macadamia cookies"],
+  "group": "food",
+  "rule": {
+    "kind": "fixed",
+    "verdict": "today"
+  },
+  "why": "Macadamia nuts make dogs ill, but they usually recover within two days.",
+  "signs": "Weak back legs, vomiting, trembling, a high temperature or stiffness.",
+  "onset": "Usually within 12 hours.",
+  "sources": [
+    {
+      "title": "Merck Veterinary Manual, Macadamia Nut Toxicosis in Dogs",
+      "url": "https://www.merckvetmanual.com/toxicology/food-hazards/macadamia-nut-toxicosis-in-dogs",
+      "quote": "Clinical signs generally resolve within 12–48 hours",
+      "checked": "2026-12-23"
+    }
+  ]
+}

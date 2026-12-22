@@ -1,0 +1,26 @@
+{
+  "label": "hops",
+  "aliases": ["brewing hops", "spent hops", "home brew"],
+  "group": "food",
+  "rule": {
+    "kind": "fixed",
+    "verdict": "now"
+  },
+  "why": "Hops can cause a sudden, life-threatening fever in any breed.",
+  "signs": "Panting, a very high temperature, restlessness, vomiting, a racing heart or seizures.",
+  "onset": "Often within 30 to 60 minutes, but up to 12 hours.",
+  "sources": [
+    {
+      "title": "Pet Poison Helpline, Brewing Hops Poisonous To Pets",
+      "url": "https://www.petpoisonhelpline.com/poison/hops/",
+      "quote": "Ingestion of used hops by dogs can result in rapid onset, life-threatening high fever",
+      "checked": "2026-12-23"
+    },
+    {
+      "title": "ASPCApro, The Rising Danger of Hops Ingestion in Pets",
+      "url": "https://www.aspcapro.org/resource/rising-danger-hops-ingestion-pets",
+      "quote": "in some cases it may take up to 12 hours post exposure",
+      "checked": "2026-12-23"
+    }
+  ]
+}

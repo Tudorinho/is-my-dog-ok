@@ -1,0 +1,26 @@
+{
+  "label": "a raw bone",
+  "aliases": ["raw bones", "marrow bone", "bone"],
+  "group": "object",
+  "rule": {
+    "kind": "fixed",
+    "verdict": "now"
+  },
+  "why": "A large piece of raw bone can block his throat or gut.",
+  "signs": "Gagging, drooling, vomiting, belly pain or straining.",
+  "onset": "Hours to days later.",
+  "sources": [
+    {
+      "title": "PDSA, Avoid emergency vet visits this Easter",
+      "url": "https://www.pdsa.org.uk/press-office/real-life-stories/avoid-emergency-vet-visits-this-easter",
+      "quote": "Raw bones can also be risky, as large chunks can break off and cause potentially fatal blockages in the throat or guts",
+      "checked": "2026-12-23"
+    },
+    {
+      "title": "PDSA, Poisons and Hazards for your pets",
+      "url": "https://www.pdsa.org.uk/pet-help-and-advice/looking-after-your-pet/all-pets/poisons-and-hazards-for-your-pets",
+      "quote": "Bones whether cooked or raw are unfortunately very hazardous to dogs.",
+      "checked": "2026-12-23"
+    }
+  ]
+}

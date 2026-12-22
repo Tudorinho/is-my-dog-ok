@@ -1,0 +1,26 @@
+{
+  "label": "crayons",
+  "aliases": ["crayon", "wax crayon"],
+  "group": "object",
+  "rule": {
+    "kind": "fixed",
+    "verdict": "today"
+  },
+  "why": "Crayons are unlikely to poison him, but several of them can upset his stomach or block his gut.",
+  "signs": "Vomiting, drooling, no appetite, belly pain or straining.",
+  "onset": null,
+  "sources": [
+    {
+      "title": "Pet Poison Helpline, Are Crayons Toxic to Dogs",
+      "url": "https://www.petpoisonhelpline.com/uncategorized/are-crayons-toxic-to-dogs/",
+      "quote": "it’s unlikely to be toxic. However, this doesn’t mean there are no risks involved.",
+      "checked": "2026-12-23"
+    },
+    {
+      "title": "Pet Poison Helpline, Are Crayons Toxic to Dogs",
+      "url": "https://www.petpoisonhelpline.com/uncategorized/are-crayons-toxic-to-dogs/",
+      "quote": "they are at risk of stomach upset or potential intestinal blockage.",
+      "checked": "2026-12-23"
+    }
+  ]
+}

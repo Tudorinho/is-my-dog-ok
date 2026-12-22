@@ -1,0 +1,17 @@
+---
+import Page from "../layouts/Page.astro";
+import { path } from "../lib/path";
+---
+
+<Page title="Page not found | Is My Dog OK?" description="This page does not exist." noindex>
+  <main class="page-x flex flex-1 flex-col items-start justify-center gap-6 py-16">
+    <h1 class="font-display text-[clamp(2.4rem,6vw,5rem)] leading-[1.05]">The dog ate this page.</h1>
+    <p class="text-xl">
+      If he ate something else,{" "}
+      <a class="underline underline-offset-4" href={path()}>
+        start here
+      </a>
+      .
+    </p>
+  </main>
+</Page>

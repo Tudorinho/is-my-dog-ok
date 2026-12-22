@@ -1,0 +1,43 @@
+{
+  "label": "raisins",
+  "aliases": [
+    "sultanas",
+    "currants",
+    "dried fruit",
+    "trail mix",
+    "fruitcake",
+    "Christmas pudding",
+    "mince pie",
+    "hot cross bun",
+    "stollen",
+    "panettone"
+  ],
+  "group": "food",
+  "rule": {
+    "kind": "fixed",
+    "verdict": "now"
+  },
+  "why": "Raisins are dried grapes, so a small handful holds a lot of what may harm his kidneys.",
+  "signs": "Vomiting, diarrhoea, no appetite, tiredness, or drinking and peeing more or less than usual.",
+  "onset": "Vomiting usually starts within 6 to 12 hours. Kidney failure can follow within 24 to 72 hours.",
+  "sources": [
+    {
+      "title": "Animal PoisonLine, Christmas Hazards",
+      "url": "https://www.animalpoisonline.co.uk/blogs/2021/06/08/christmas-hazards/",
+      "quote": "Ingestion of even a small quantity can cause severe kidney damage.",
+      "checked": "2026-12-23"
+    },
+    {
+      "title": "Merck Veterinary Manual, Grape, Raisin, and Tamarind Toxicosis in Dogs",
+      "url": "https://www.merckvetmanual.com/toxicology/food-hazards/grape-raisin-and-tamarind-vitis-spp-tamarindus-spp-toxicosis-in-dogs",
+      "quote": "may contain enough tartaric acid to pose a risk for renal effects in dogs",
+      "checked": "2026-12-23"
+    },
+    {
+      "title": "Frontiers in Veterinary Science, Household Food Items Toxic to Dogs and Cats",
+      "url": "https://www.frontiersin.org/articles/10.3389/fvets.2016.00026/full",
+      "quote": "ingestion of any quantity of these fruits should be considered as a potential clinical problem",
+      "checked": "2026-12-23"
+    }
+  ]
+}

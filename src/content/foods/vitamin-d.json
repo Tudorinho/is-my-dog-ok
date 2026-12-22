@@ -1,0 +1,26 @@
+{
+  "label": "vitamin D tablets",
+  "aliases": ["vitamin D3", "cholecalciferol", "psoriasis cream"],
+  "group": "poison",
+  "rule": {
+    "kind": "fixed",
+    "verdict": "now"
+  },
+  "why": "Too much vitamin D raises calcium in the blood and can damage his kidneys.",
+  "signs": "Vomiting, diarrhoea, drinking and peeing more, weakness or no appetite.",
+  "onset": "Not at once. Usually 12 to 48 hours.",
+  "sources": [
+    {
+      "title": "Animal PoisonLine, Vitamin D supplements – toxic risks to our pets from the sunshine vitamin",
+      "url": "https://www.animalpoisonline.co.uk/blogs/2017/11/23/vitamin-d-supplements-toxic-risks-to-our-pets-from-the-sunshine-vitamin/",
+      "quote": "Signs of vitamin D poisoning do not occur immediately and may take hours to manifest",
+      "checked": "2026-12-23"
+    },
+    {
+      "title": "Merck Veterinary Manual, Toxicoses in Animals From Human Multivitamins and Supplements",
+      "url": "https://www.merckvetmanual.com/toxicology/toxicoses-from-human-vitamins-minerals-and-dietary-supplements/toxicoses-in-animals-from-human-multivitamins-and-supplements",
+      "quote": "Acute kidney injury can occur in later stages of the toxicosis.",
+      "checked": "2026-12-23"
+    }
+  ]
+}

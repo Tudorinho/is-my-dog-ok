@@ -1,0 +1,38 @@
+{
+  "label": "chocolate spread",
+  "aliases": ["Nutella", "hazelnut spread"],
+  "group": "food",
+  "rule": {
+    "kind": "dose",
+    "mgPerGram": 2.4
+  },
+  "why": "Chocolate spread holds about as much of the stimulants as milk chocolate.",
+  "signs": "Vomiting, diarrhoea, unusual thirst, restlessness, a racing heart, or seizures.",
+  "onset": "Usually within 6 to 12 hours. In severe cases it can last up to 72 hours.",
+  "sources": [
+    {
+      "title": "USDA FoodData Central, Chocolate-flavored hazelnut spread",
+      "url": "https://fdc.nal.usda.gov/food-details/168000/nutrients",
+      "quote": "Theobromine 230 mg",
+      "checked": "2026-12-23"
+    },
+    {
+      "title": "Merck Veterinary Manual, Chocolate Toxicosis in Animals",
+      "url": "https://www.merckvetmanual.com/toxicology/food-hazards/chocolate-toxicosis-in-animals",
+      "quote": "may occur in dogs ingesting 20 mg/kg",
+      "checked": "2026-12-23"
+    },
+    {
+      "title": "Merck Veterinary Manual, Chocolate Toxicosis in Animals",
+      "url": "https://www.merckvetmanual.com/toxicology/food-hazards/chocolate-toxicosis-in-animals",
+      "quote": "severe clinical signs and death may occur at much lower doses, and individual susceptibility to methylxanthines varies",
+      "checked": "2026-12-23"
+    },
+    {
+      "title": "Merck Veterinary Manual, Chocolate Toxicosis in Animals",
+      "url": "https://www.merckvetmanual.com/toxicology/food-hazards/chocolate-toxicosis-in-animals",
+      "quote": "Clinical signs of chocolate toxicosis usually occur within 6–12 hours after ingestion",
+      "checked": "2026-12-23"
+    }
+  ]
+}

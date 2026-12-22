@@ -1,0 +1,37 @@
+{
+  "label": "a toy",
+  "aliases": [
+    "ball",
+    "tennis ball",
+    "squeaker",
+    "rubber toy",
+    "lego",
+    "bouncy ball",
+    "children’s toy",
+    "dummy",
+    "pacifier",
+    "stuffing from a toy"
+  ],
+  "group": "object",
+  "rule": {
+    "kind": "fixed",
+    "verdict": "now"
+  },
+  "why": "A swallowed toy, or a piece of one, can block his throat or gut.",
+  "signs": "Vomiting, no appetite, belly pain, tiredness, straining, or no stools.",
+  "onset": "Hours to days later. Some dogs show nothing until the gut is damaged.",
+  "sources": [
+    {
+      "title": "PDSA, Gut blockage (foreign body) in dogs",
+      "url": "https://www.pdsa.org.uk/pet-help-and-advice/pet-health-hub/conditions/gut-blockages-in-dogs",
+      "quote": "Contact your vet immediately for an emergency appointment if your dog has swallowed something they shouldn’t have or are showing any of the symptoms above.",
+      "checked": "2026-12-23"
+    },
+    {
+      "title": "FDA, Keep Your Dogs and Cats Safe From Holiday Hazards",
+      "url": "https://www.fda.gov/consumers/consumer-updates/keep-your-dogs-and-cats-safe-holiday-hazards",
+      "quote": "If a bone or chew toy lodges in your dog’s stomach or intestines, the symptoms might not be immediate.",
+      "checked": "2026-12-23"
+    }
+  ]
+}

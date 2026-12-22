@@ -1,0 +1,26 @@
+{
+  "label": "blue cheese",
+  "aliases": ["Stilton", "Roquefort", "Gorgonzola", "mouldy cheese"],
+  "group": "food",
+  "rule": {
+    "kind": "fixed",
+    "verdict": "now"
+  },
+  "why": "The mould in blue cheese can cause a high temperature and seizures.",
+  "signs": "Vomiting, diarrhoea, trembling, a high temperature or seizures.",
+  "onset": null,
+  "sources": [
+    {
+      "title": "PDSA, Poisons and Hazards for your pets",
+      "url": "https://www.pdsa.org.uk/pet-help-and-advice/looking-after-your-pet/all-pets/poisons-and-hazards-for-your-pets",
+      "quote": "It can cause vomiting, diarrhoea, high temperature, and even seizures.",
+      "checked": "2026-12-23"
+    },
+    {
+      "title": "PDSA, Poisons and Hazards for your pets",
+      "url": "https://www.pdsa.org.uk/pet-help-and-advice/looking-after-your-pet/all-pets/poisons-and-hazards-for-your-pets",
+      "quote": "Blue cheese is made using a fungus, which dogs can be sensitive to.",
+      "checked": "2026-12-23"
+    }
+  ]
+}

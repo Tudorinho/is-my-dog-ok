@@ -1,0 +1,37 @@
+{
+  "label": "string or ribbon",
+  "aliases": [
+    "ribbon",
+    "thread",
+    "dental floss",
+    "tinsel",
+    "yarn",
+    "wool",
+    "shoelace",
+    "hair tie",
+    "fishing line",
+    "elastic band"
+  ],
+  "group": "object",
+  "rule": {
+    "kind": "fixed",
+    "verdict": "now"
+  },
+  "why": "String can cut through his gut. If you see an end, never pull it.",
+  "signs": "Vomiting that does not stop, a sore belly, no stools, or string hanging from his mouth or bottom.",
+  "onset": "He may look normal at first.",
+  "sources": [
+    {
+      "title": "Texas A&M College of Veterinary Medicine, Choosing Safe Holiday Gifts For Pets",
+      "url": "https://vetmed.tamu.edu/news/pet-talk/safe-holiday-gifts-for-pets/",
+      "quote": "If a pet has swallowed ribbon, string, or tinsel, owners should contact their veterinarian or an emergency veterinary clinic immediately",
+      "checked": "2026-12-23"
+    },
+    {
+      "title": "Merck Veterinary Manual, Gastrointestinal Obstruction in Small Animals",
+      "url": "https://www.merckvetmanual.com/digestive-system/surgical-problems-of-the-gastrointestinal-tract-in-small-animals/gastrointestinal-obstruction-in-small-animals",
+      "quote": "it must never be pulled in hopes of retrieving the foreign body, because it may be embedded in the tissue and pulling may lead to perforation.",
+      "checked": "2026-12-23"
+    }
+  ]
+}

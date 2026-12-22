@@ -1,0 +1,26 @@
+{
+  "label": "glue",
+  "aliases": ["Gorilla Glue", "wood glue", "super glue", "expanding glue", "polyurethane glue", "expanding foam"],
+  "group": "poison",
+  "rule": {
+    "kind": "fixed",
+    "verdict": "now"
+  },
+  "why": "Some glues swell in the stomach until it is full, even from a small amount.",
+  "signs": "A swollen or painful belly, vomiting or restlessness.",
+  "onset": null,
+  "sources": [
+    {
+      "title": "Pet Poison Helpline, Gorilla Glue Hidden Danger - diisocyanates",
+      "url": "https://www.petpoisonhelpline.com/uncategorized/gorilla-glue-hidden-danger/",
+      "quote": "Even a very small amount of ingested adhesive can expand until the stomach is completely filled",
+      "checked": "2026-12-23"
+    },
+    {
+      "title": "Pet Poison Helpline, Gorilla Glue Hidden Danger - diisocyanates",
+      "url": "https://www.petpoisonhelpline.com/uncategorized/gorilla-glue-hidden-danger/",
+      "quote": "So once we’re in this situation, surgery is required to remove the foreign body from the stomach.",
+      "checked": "2026-12-23"
+    }
+  ]
+}

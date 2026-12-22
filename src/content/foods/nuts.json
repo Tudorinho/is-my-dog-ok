@@ -1,0 +1,26 @@
+{
+  "label": "nuts",
+  "aliases": ["almonds", "walnuts", "pecans", "hazelnuts", "cashews", "pistachios", "peanuts", "mixed nuts"],
+  "group": "food",
+  "rule": {
+    "kind": "fixed",
+    "verdict": "today"
+  },
+  "why": "Nuts are very fatty and can upset his stomach or his pancreas. If any were mouldy or macadamias, search for those instead.",
+  "signs": "Vomiting, diarrhoea, belly pain or no appetite.",
+  "onset": null,
+  "sources": [
+    {
+      "title": "ASPCA, People Foods to Avoid Feeding Your Pets",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/people-foods-avoid-feeding-your-pets",
+      "quote": "These fats can cause vomiting and diarrhea, and potentially pancreatitis in some pets.",
+      "checked": "2026-12-23"
+    },
+    {
+      "title": "ASPCA, People Foods to Avoid Feeding Your Pets",
+      "url": "https://www.aspca.org/pet-care/aspca-poison-control/people-foods-avoid-feeding-your-pets",
+      "quote": "Nuts, including almonds, pecans and walnuts, contain high amounts of oils and fats.",
+      "checked": "2026-12-23"
+    }
+  ]
+}

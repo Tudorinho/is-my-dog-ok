@@ -1,0 +1,20 @@
+{
+  "label": "plain baked bread",
+  "aliases": ["bread", "toast", "bun", "baguette", "bagel"],
+  "group": "food",
+  "rule": {
+    "kind": "fixed",
+    "verdict": "watch"
+  },
+  "why": "Small pieces of plain baked bread are a common treat. Raisins, garlic or raw dough in it change the answer, so search for those.",
+  "signs": "Vomiting, diarrhoea, gagging or a swollen belly.",
+  "onset": null,
+  "sources": [
+    {
+      "title": "ASPCApro, People Foods Pets Should Never Eat",
+      "url": "https://www.aspcapro.org/resource/people-foods-pets-should-never-eat",
+      "quote": "Because risk diminishes after the dough is cooked and the yeast has fully risen, pets can have small bits of bread as treats.",
+      "checked": "2026-12-23"
+    }
+  ]
+}
